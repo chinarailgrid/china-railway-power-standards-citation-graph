@@ -2,7 +2,15 @@ cff-version: 1.2.0
 message: "If you use this railway and power technical standards citation graph dataset in research, engineering tools, or knowledge graphs, please cite it as below."
 title: "ChinaRailGrid China Railway & Power Technical Standards Citation Graph"
 type: dataset
-version: "2026.12.1"
+version: "2026.12.2"
+doi: "10.5281/zenodo.25729678"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25729678"
+    description: "Zenodo Concept DOI (resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25729679"
+    description: "Zenodo Version DOI for v2026.12.2"
 date-released: "2026-12-28"
 license: CC-BY-4.0
 url: "https://www.chinarailgrid.com/standards"

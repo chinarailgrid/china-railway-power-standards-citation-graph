@@ -1,6 +1,6 @@
 # China Railway & Power Technical Standards Citation Graph
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Standards: 5,013](https://img.shields.io/badge/Standards-5%2C013-0B1B33.svg)](data/standards_nodes.csv) [![Citation Edges: 48,145](https://img.shields.io/badge/Citation_Edges-48%2C145-D4A243.svg)](data/citation_edges.csv) [![Supersession DAG: 1,945](https://img.shields.io/badge/Supersession_DAG-1%2C945-1E3A5F.svg)](data/supersession_edges.csv)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729678.svg)](https://doi.org/10.5281/zenodo.25729678) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Standards: 5,013](https://img.shields.io/badge/Standards-5%2C013-0B1B33.svg)](data/standards_nodes.csv) [![Citation Edges: 48,145](https://img.shields.io/badge/Citation_Edges-48%2C145-D4A243.svg)](data/citation_edges.csv) [![Supersession DAG: 1,945](https://img.shields.io/badge/Supersession_DAG-1%2C945-1E3A5F.svg)](data/supersession_edges.csv)
 
 Open, machine-readable directed normative citation graph and revision-lifecycle DAG for **5,013 Chinese and international railway and power-grid technical standards** (`GB/T`, `TB/T`, `DL/T`, `Q/GDW`, `T/CEC`, `TB`, `EN`, `GTJ`, `GB`, `NB/T`, `Q/CR`, `IEC`, `JB/T`, and 34 additional series). Built for bibliometric network analysis, GraphRAG, EPC compliance impact modeling, and regulatory lifecycle tracking.
 
