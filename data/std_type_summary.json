@@ -1,0 +1,481 @@
+{
+  "dataset": "ChinaRailGrid Standards Citation Summary by Issuing Body",
+  "version": "2026.12.1",
+  "snapshot_date": "2026-12-28",
+  "license": "CC-BY-4.0",
+  "source": "https://www.chinarailgrid.com/standards",
+  "record_count": 47,
+  "notice": "Bibliographic metadata, lifecycle status, official adoption notices, and directed normative citation graph edges only. Full standard texts and normative tables remain subject to their respective issuing organizations' copyright.",
+  "records": [
+    {
+      "std_type": "GB/T",
+      "total_standards": 1588,
+      "active_count": 1501,
+      "superseded_count": 87,
+      "crcc_cited_count": 20,
+      "with_en_title_count": 1330,
+      "outgoing_citations": 19703,
+      "incoming_citations": 12459
+    },
+    {
+      "std_type": "TB/T",
+      "total_standards": 1005,
+      "active_count": 959,
+      "superseded_count": 46,
+      "crcc_cited_count": 190,
+      "with_en_title_count": 723,
+      "outgoing_citations": 11106,
+      "incoming_citations": 2013
+    },
+    {
+      "std_type": "DL/T",
+      "total_standards": 546,
+      "active_count": 543,
+      "superseded_count": 3,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 527,
+      "outgoing_citations": 5392,
+      "incoming_citations": 787
+    },
+    {
+      "std_type": "Q/GDW",
+      "total_standards": 520,
+      "active_count": 520,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 427,
+      "outgoing_citations": 5242,
+      "incoming_citations": 215
+    },
+    {
+      "std_type": "T/CEC",
+      "total_standards": 158,
+      "active_count": 158,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 140,
+      "outgoing_citations": 1611,
+      "incoming_citations": 44
+    },
+    {
+      "std_type": "TB",
+      "total_standards": 155,
+      "active_count": 129,
+      "superseded_count": 26,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 18,
+      "outgoing_citations": 23,
+      "incoming_citations": 39
+    },
+    {
+      "std_type": "EN",
+      "total_standards": 122,
+      "active_count": 119,
+      "superseded_count": 3,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 112,
+      "outgoing_citations": 561,
+      "incoming_citations": 83
+    },
+    {
+      "std_type": "GTJ",
+      "total_standards": 107,
+      "active_count": 105,
+      "superseded_count": 2,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 54,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "GB",
+      "total_standards": 106,
+      "active_count": 103,
+      "superseded_count": 3,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 87,
+      "outgoing_citations": 763,
+      "incoming_citations": 1146
+    },
+    {
+      "std_type": "TB/T 修改单",
+      "total_standards": 105,
+      "active_count": 105,
+      "superseded_count": 0,
+      "crcc_cited_count": 38,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "NB/T",
+      "total_standards": 78,
+      "active_count": 76,
+      "superseded_count": 2,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 76,
+      "outgoing_citations": 928,
+      "incoming_citations": 25
+    },
+    {
+      "std_type": "Q/CR",
+      "total_standards": 70,
+      "active_count": 70,
+      "superseded_count": 0,
+      "crcc_cited_count": 21,
+      "with_en_title_count": 57,
+      "outgoing_citations": 585,
+      "incoming_citations": 14
+    },
+    {
+      "std_type": "IEC",
+      "total_standards": 66,
+      "active_count": 66,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 29,
+      "outgoing_citations": 95,
+      "incoming_citations": 491
+    },
+    {
+      "std_type": "GTCC",
+      "total_standards": 60,
+      "active_count": 60,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 97,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "JB/T",
+      "total_standards": 54,
+      "active_count": 54,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 48,
+      "outgoing_citations": 505,
+      "incoming_citations": 108
+    },
+    {
+      "std_type": "IS",
+      "total_standards": 39,
+      "active_count": 39,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 39,
+      "outgoing_citations": 51,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "IS/IEC",
+      "total_standards": 27,
+      "active_count": 27,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 27,
+      "outgoing_citations": 137,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "TZJ",
+      "total_standards": 22,
+      "active_count": 22,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "CJ/T",
+      "total_standards": 20,
+      "active_count": 19,
+      "superseded_count": 1,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 19,
+      "outgoing_citations": 402,
+      "incoming_citations": 16
+    },
+    {
+      "std_type": "T/CEEIA",
+      "total_standards": 19,
+      "active_count": 19,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 19,
+      "outgoing_citations": 280,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "IEEE",
+      "total_standards": 18,
+      "active_count": 15,
+      "superseded_count": 3,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 16,
+      "outgoing_citations": 0,
+      "incoming_citations": 1
+    },
+    {
+      "std_type": "Q/CSG",
+      "total_standards": 17,
+      "active_count": 17,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 9,
+      "outgoing_citations": 267,
+      "incoming_citations": 19
+    },
+    {
+      "std_type": "CJJ/T",
+      "total_standards": 14,
+      "active_count": 14,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 13,
+      "outgoing_citations": 0,
+      "incoming_citations": 8
+    },
+    {
+      "std_type": "UL",
+      "total_standards": 14,
+      "active_count": 14,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 6,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "规章/其他",
+      "total_standards": 12,
+      "active_count": 12,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "CNCA-RC",
+      "total_standards": 11,
+      "active_count": 11,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "ETSI",
+      "total_standards": 8,
+      "active_count": 8,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 8,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "EU-TSI",
+      "total_standards": 8,
+      "active_count": 8,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 8,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "GB/Z",
+      "total_standards": 6,
+      "active_count": 6,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 5,
+      "outgoing_citations": 86,
+      "incoming_citations": 2
+    },
+    {
+      "std_type": "FM",
+      "total_standards": 5,
+      "active_count": 5,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 2,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "ISO",
+      "total_standards": 5,
+      "active_count": 5,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 3,
+      "outgoing_citations": 19,
+      "incoming_citations": 32
+    },
+    {
+      "std_type": "BS EN",
+      "total_standards": 4,
+      "active_count": 4,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 4,
+      "outgoing_citations": 40,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "CNAS",
+      "total_standards": 4,
+      "active_count": 4,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 2,
+      "outgoing_citations": 49,
+      "incoming_citations": 2
+    },
+    {
+      "std_type": "ANSI/ISA",
+      "total_standards": 2,
+      "active_count": 2,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "API",
+      "total_standards": 2,
+      "active_count": 2,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 2,
+      "outgoing_citations": 2,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "DL",
+      "total_standards": 2,
+      "active_count": 2,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 2,
+      "outgoing_citations": 49,
+      "incoming_citations": 10
+    },
+    {
+      "std_type": "GB-DRAFT",
+      "total_standards": 2,
+      "active_count": 2,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "YB/T",
+      "total_standards": 2,
+      "active_count": 2,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 15,
+      "incoming_citations": 12
+    },
+    {
+      "std_type": "企业标准/技术条件",
+      "total_standards": 2,
+      "active_count": 2,
+      "superseded_count": 0,
+      "crcc_cited_count": 1,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "CEN-TS",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 1,
+      "outgoing_citations": 29,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "CJJ",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 1,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "DIN EN",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 1,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "GOV-REPORT",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 1,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "IS/ISO",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 1,
+      "outgoing_citations": 10,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "NFPA",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "YS/T",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 0,
+      "incoming_citations": 0
+    },
+    {
+      "std_type": "地方标准",
+      "total_standards": 1,
+      "active_count": 1,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 66,
+      "incoming_citations": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "ChinaRailGrid China Railway & Power Technical Standards Citation Graph (5,013 Standards, 48,167 Directed Citation Edges, 1,945 Supersession DAG Edges)",
+  "upload_type": "dataset",
+  "description": "Open, machine-readable directed normative citation network and lifecycle replacement DAG for Chinese railway electrification, rolling stock, signaling, track, and power-grid equipment standards. Covers 5,013 indexed technical standards across 47 issuing-body series (GB/T, TB/T, DL/T, Q/GDW, T/CEC, TB, EN, GTJ, GB, NB/T, Q/CR, IEC, JB/T, and others; 4,837 active, 176 superseded, 270 CRCC-cited, 430 official international adoption mappings), 48,167 cleaned directed normative citation edges (17,526 in-corpus, 30,641 linking to 8,628 external standards, 9,574 targeting international IEC/ISO/EN/IEEE standards), 1,945 verified acyclic supersession lifecycle edges across 3,523 standards (0 cycles, max chain depth 3), precomputed PageRank and degree centrality over the unified 13,641-node citation graph, top-200 most-cited standards, and issuing-body summary statistics. Bibliographic metadata and directed citation edges only; full standard texts and normative tables remain subject to issuing bodies' copyright. Maintained by ChinaRailGrid (https://www.chinarailgrid.com/standards) as part of the isot.si (https://isot.si/) verified corpora ecosystem.",
+  "creators": [
+    {
+      "name": "ChinaRailGrid Standards & Engineering Desk",
+      "affiliation": "ChinaRailGrid (https://www.chinarailgrid.com)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "citation graph",
+    "technical standards",
+    "knowledge graph",
+    "railway electrification",
+    "power grid equipment",
+    "Chinese railway standards",
+    "TB/T standards",
+    "GB/T standards",
+    "IEC standards",
+    "PageRank",
+    "supersession DAG",
+    "bibliometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25724361",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.chinarailgrid.com/standards",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/chinarailgrid/china-railway-power-standards-citation-graph",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://isot.si/",
+      "relation": "isPartOf",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}
