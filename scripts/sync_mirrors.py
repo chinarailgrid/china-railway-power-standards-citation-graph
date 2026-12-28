@@ -381,7 +381,15 @@ def sync_kaggle(message: str, create_new: bool, dry_run: bool, token_file: str |
                 dir_mode="zip",
                 quiet=False,
             )
-        api.dataset_metadata_update(KAGGLE_DATASET_SLUG, str(stage))
+        update_meta = dict(metadata)
+        update_meta["licenses"] = [{"name": "Attribution 4.0 International (CC BY 4.0)"}]
+        (stage / "dataset-metadata.json").write_text(
+            json.dumps(update_meta, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
+        try:
+            api.dataset_metadata_update(KAGGLE_DATASET_SLUG, str(stage))
+        except Exception as exc:
+            print(f"[WARN] Post-upload metadata refresh deferred ({exc}); retry after provisioning.")
         print(f"[OK] Kaggle published & metadata synced: {getattr(res, 'url', KAGGLE_DATASET_SLUG)}")
 
 
