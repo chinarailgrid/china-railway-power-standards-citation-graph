@@ -9,7 +9,7 @@ Every dataset table is distributed in UTF-8 RFC-4180 CSV (`\n` line endings, no 
 | CSV File | JSON / JSONL File | Records | Primary Key |
 |---|---|---:|---|
 | `data/standards_nodes.csv` | `data/standards_nodes.json` | 5,013 | `code` |
-| `data/citation_edges.csv` | `data/citation_edges.jsonl` | 48,167 | `(source_code, target_base_code)` |
+| `data/citation_edges.csv` | `data/citation_edges.jsonl` | 48,145 | `(source_code, target_base_code)` |
 | `data/supersession_edges.csv` | `data/supersession_edges.json` | 1,945 | `(older_code, newer_code)` |
 | `data/top_cited_standards.csv` | `data/top_cited_standards.json` | 200 | `rank` (1..200) |
 | `data/std_type_summary.csv` | `data/std_type_summary.json` | 47 | `std_type` |
@@ -27,7 +27,7 @@ JSON files wrap `records` in a metadata header containing `dataset`, `version`, 
 | `year` | integer | No | Four-digit publication year (`1963` to `2026`). |
 | `std_type` | string | No | Issuing body or document series (`GB/T`, `TB/T`, `DL/T`, `Q/GDW`, `IEC`, `EN`, etc.; 47 distinct values). |
 | `title_zh` | string | No | Official Chinese standard title (or original English title for pure international editions). |
-| `title_en` | string | Yes | Verified English standard title (`3,763` populated; non-title code/boilerplate placeholders cleared to empty string). |
+| `title_en` | string | Yes | Verified English standard title (`3,712` populated; non-title code, copyright banner, non-English, and cover boilerplate placeholders cleared to empty string). |
 | `status` | enum | No | Lifecycle status: `active` (`4,837`) or `superseded` (`176`). |
 | `publish_date` | date | Yes | ISO-8601 publication date (`YYYY-MM-DD`) when recorded. |
 | `effective_date` | date | Yes | ISO-8601 implementation/effective date (`YYYY-MM-DD`) when recorded. |
@@ -38,11 +38,11 @@ JSON files wrap `records` in a metadata header containing `dataset`, `version`, 
 | `crcc_cited` | boolean | No | `true` (`270` nodes) if cited in active China Railway Test & Certification Centre (CRCC) certification scopes. |
 | `primary_sector` | enum | No | Primary ChinaRailGrid engineering sector code (`S1` through `S6`). |
 | `in_degree` | integer | No | Count of cleaned incoming citation edges resolving to this node in the unified citation graph. |
-| `out_degree` | integer | No | Count of cleaned outgoing normative citation edges emitted by this node (`SUM = 48,167`). |
-| `pagerank` | float | No | Precomputed directed PageRank score (`d = 0.85`, 8 decimal places) over the unified 13,641-node citation graph. |
-| `chinarailgrid_url` | URL | No | Canonical ChinaRailGrid hub page (`https://www.chinarailgrid.com/standards/<slug>`, `118` nodes) or live status lookup URL (`https://www.chinarailgrid.com/standards?q=<urlencoded_code>`, `4,895` nodes). |
+| `out_degree` | integer | No | Count of cleaned outgoing normative citation edges emitted by this node (`SUM = 48,145`). |
+| `pagerank` | float | No | Precomputed directed PageRank score (`d = 0.85`, 8 decimal places) over the unified 13,594-node citation graph. |
+| `chinarailgrid_url` | URL | No | Canonical ChinaRailGrid hub page (`https://www.chinarailgrid.com/standards/<slug>`, `118` nodes across `33` hubs) or live status lookup URL (`https://www.chinarailgrid.com/standards?q=<urlencoded_code>`, `4,895` nodes). |
 
-### 2.2 `citation_edges.csv` (48,167 rows, 8 columns)
+### 2.2 `citation_edges.csv` (48,145 rows, 8 columns)
 
 | Column | Type | Nullable | Description |
 |---|---|---:|---|
@@ -51,9 +51,9 @@ JSON files wrap `records` in a metadata header containing `dataset`, `version`, 
 | `source_std_type` | string | No | Issuing body of the citing standard. |
 | `target_code` | string | No | Normalized cited standard code (dated when a year suffix was cited, undated when base-only). |
 | `target_base_code` | string | No | Canonical year-stripped base code of the cited standard. |
-| `target_std_type` | string | No | Issuing body prefix of the cited standard (`32` distinct issuing bodies). |
-| `target_in_corpus` | boolean | No | `true` (`17,526` edges) if `target_base_code` resolves to an indexed node in `standards_nodes.csv`; `false` (`30,641` edges) for external targets. |
-| `target_is_international` | boolean | No | `true` (`9,574` edges) if `target_std_type` is an international or non-Chinese standards body (`IEC`, `ISO`, `EN`, `IEEE`, `IEC/TS`, `IEC/TR`, `DIN EN`, `BS EN`, `CEN/TS`, `ENV`, etc.). |
+| `target_std_type` | string | No | Issuing body prefix of the cited standard (`31` distinct issuing bodies). |
+| `target_in_corpus` | boolean | No | `true` (`17,548` edges) if `target_base_code` resolves to an indexed node in `standards_nodes.csv`; `false` (`30,597` edges) for external targets. |
+| `target_is_international` | boolean | No | `true` (`9,565` edges) if `target_std_type` is an international or non-Chinese standards body (`IEC`, `ISO`, `EN`, `IEC/TS`, `IEEE`, `IEC/TR`, `DIN EN`, `BS EN`, `CEN/TS`, `ENV`, etc.). |
 
 ### 2.3 `supersession_edges.csv` (1,945 rows, 6 columns)
 
@@ -82,9 +82,9 @@ All sums reconcile identically with `standards_nodes.csv`:
 - `SUM(total_standards) = 5,013`
 - `SUM(active_count) = 4,837` and `SUM(superseded_count) = 176`
 - `SUM(crcc_cited_count) = 270`
-- `SUM(with_en_title_count) = 3,763`
-- `SUM(outgoing_citations) = 48,167` (total directed citation edges)
-- `SUM(incoming_citations) = 17,526` (total in-corpus incoming citations)
+- `SUM(with_en_title_count) = 3,712`
+- `SUM(outgoing_citations) = 48,145` (total directed citation edges)
+- `SUM(incoming_citations) = 17,548` (total in-corpus incoming citations)
 
 ## 3. Graph Resolution & PageRank Methodology
 
@@ -92,7 +92,7 @@ All sums reconcile identically with `standards_nodes.csv`:
 
 Under GB/T 1.1 and ISO/IEC Directives Part 2, normative references appear either as **dated references** (binding a specific year edition, e.g., `GB/T 16927.1-2011`) or **undated references** (binding the latest active edition of the base family, e.g., `GB/T 16927.1`).
 
-To preserve exact degree conservation (`SUM(in_degree) = SUM(out_degree) = 48,167`) across the full citation ecosystem, we construct the unified directed graph $G = (V, E)$ where $V = V_{\text{corpus}} \cup V_{\text{external}}$ (`5,013 + 8,628 = 13,641` nodes):
+To preserve exact degree conservation (`SUM(in_degree) = SUM(out_degree) = 48,145`) across the full citation ecosystem, we construct the unified directed graph $G = (V, E)$ where $V = V_{\text{corpus}} \cup V_{\text{external}}$ (`5,013 + 8,581 = 13,594` nodes):
 
 1. Every edge $(u, t)$ originates at an indexed standard $u \in V_{\text{corpus}}$ (`source_code`).
 2. Target resolution maps each cleaned reference $t$ to a single node $v \in V$:
@@ -103,7 +103,7 @@ To preserve exact degree conservation (`SUM(in_degree) = SUM(out_degree) = 48,16
 
 ### 3.2 PageRank Formulation
 
-Standard power-iteration PageRank is computed on the unified 13,641-node directed graph $G = (V, E)$ with damping factor $d = 0.85$:
+Standard power-iteration PageRank is computed on the unified 13,594-node directed graph $G = (V, E)$ with damping factor $d = 0.85$:
 
 $$PR^{(k+1)}(v) = \frac{1 - d}{|V|} + d \cdot \frac{\sum_{w \in D} PR^{(k)}(w)}{|V|} + d \sum_{u \in N^{-}(v)} \frac{PR^{(k)}(u)}{\deg^{+}(u)}$$
 
@@ -119,12 +119,12 @@ Directed replacement edges `(older_code -> newer_code)` are synthesized from bot
 
 | Code | Sector Name | Corpus Nodes | Outgoing Citations | In-Corpus Incoming |
 |---|---|---:|---:|---:|
-| `S1` | Railway Electrification, Signaling & Telecom | 898 | 6,400 | 1,778 |
-| `S2` | Track, Bridges, Tunnels & Civil Works | 415 | 2,744 | 555 |
-| `S3` | Rolling Stock & Railway Spare Parts | 753 | 7,452 | 1,709 |
-| `S4` | Power Transmission & Distribution | 2,150 | 22,898 | 7,582 |
-| `S5` | Power Fittings, Insulators & Cable Accessories | 418 | 4,007 | 2,294 |
-| `S6` | Motors, Drives & Industrial Components | 379 | 4,663 | 3,608 |
+| `S1` | Railway Electrification, Signaling & Telecom | 898 | 6,397 | 1,786 |
+| `S2` | Track, Bridges, Tunnels & Civil Works | 415 | 2,742 | 555 |
+| `S3` | Rolling Stock & Railway Spare Parts | 753 | 7,445 | 1,709 |
+| `S4` | Power Transmission & Distribution | 2,150 | 22,892 | 7,585 |
+| `S5` | Power Fittings, Insulators & Cable Accessories | 418 | 4,007 | 2,299 |
+| `S6` | Motors, Drives & Industrial Components | 379 | 4,662 | 3,614 |
 
 ### 4.2 Chinese Document Series Labels
 
@@ -139,5 +139,5 @@ Most `std_type` codes are standard Latin acronyms (`GB/T`, `TB/T`, `DL/T`, `Q/GD
 
 Each standard node is linked to [https://www.chinarailgrid.com/standards](https://www.chinarailgrid.com/standards) using a two-tier deterministic rule cross-referenced against the 38 live ChinaRailGrid standard hubs:
 
-1. **Canonical Hub Match (`118` corpus nodes across `32` matched hubs)**: When a node's normalized `base_code` matches a live hub's standard code or multi-part series prefix (e.g., `TB/T 2075.1-2024` -> `https://www.chinarailgrid.com/standards/tb-t-2075`, `GB/T 21561.1-2025` -> `https://www.chinarailgrid.com/standards/gb-t-21561`, `IEC 62271-200-2003` -> `https://www.chinarailgrid.com/standards/iec-62271-200`), it receives the dedicated hub URL.
+1. **Canonical Hub Match (`118` corpus nodes across `33` matched hubs)**: When a node's normalized `base_code` matches a live hub's standard code or multi-part series prefix (e.g., `TB/T 2075.1-2024` -> `https://www.chinarailgrid.com/standards/tb-t-2075`, `GB/T 21561.1-2025` -> `https://www.chinarailgrid.com/standards/gb-t-21561`, `IEC 62271-200-2003` -> `https://www.chinarailgrid.com/standards/iec-62271-200`), it receives the dedicated hub URL.
 2. **Live Engine Query Link (`4,895` corpus nodes)**: All remaining indexed standards receive `https://www.chinarailgrid.com/standards?q=<urlencoded_code>`, resolving directly in the live Standards Status Engine.

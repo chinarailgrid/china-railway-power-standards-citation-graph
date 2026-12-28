@@ -6,21 +6,21 @@ Quantitative network analysis of the **ChinaRailGrid China Railway & Power Techn
 
 | Topology Property | Unified Graph (Corpus + External) | Corpus-Only Subgraph |
 |---|---:|---:|
-| Total Nodes (`|V|`) | 13,641 | 5,013 |
-| Directed Citation Edges (`|E|`) | 48,167 | 17,526 |
-| Weakly Connected Components (WCC) | 1,171 | 1,477 |
-| Giant WCC Size (% of nodes) | 12,396 (90.87%) | 3,507 (69.96%) |
-| Isolated Nodes (degree 0) | 1,138 | 1,456 |
-| Non-Trivial Strongly Connected Components (SCC, size >= 2) | 83 | 83 |
-| Largest SCC Size | 99 | 99 |
+| Total Nodes (`|V|`) | 13,594 | 5,013 |
+| Directed Citation Edges (`|E|`) | 48,145 | 17,548 |
+| Weakly Connected Components (WCC) | 1,170 | 1,476 |
+| Giant WCC Size (% of nodes) | 12,350 (90.85%) | 3,508 (69.98%) |
+| Isolated Nodes (degree 0) | 1,137 | 1,455 |
+| Non-Trivial Strongly Connected Components (SCC, size >= 2) | 82 | 82 |
+| Largest SCC Size | 101 | 101 |
 
-Key structural observation: **90.87% of all 13,641 nodes** (and **69.96%** of the 5,013 indexed standards internally) belong to a single giant weakly connected component. Although Chinese railway (`TB/T`, `Q/CR`), electric power (`DL/T`, `Q/GDW`, `NB/T`), and national (`GB/T`, `GB`) standards are published by separate regulatory authorities, they interlock densely through shared high-voltage testing, EMC immunity, insulation coordination, mechanical fastening, and packaging specifications.
+Key structural observation: **90.85% of all 13,594 nodes** (and **69.98%** of the 5,013 indexed standards internally) belong to a single giant weakly connected component. Although Chinese railway (`TB/T`, `Q/CR`), electric power (`DL/T`, `Q/GDW`, `NB/T`), and national (`GB/T`, `GB`) standards are published by separate regulatory authorities, they interlock densely through shared high-voltage testing, EMC immunity, insulation coordination, mechanical fastening, and packaging specifications.
 
 ## 2. Degree Distributions & Structural Hubs
 
 - **Citing corpus nodes (`out_degree >= 1`)**: **3,424** of 5,013 standards (`68.30%`); the remaining `1,589` standards consist primarily of amendment sheets (`TB/T 修改单`), short inspection rules (`GTJ`/`GTCC`), and non-normative or older scanned editions without parsed normative reference clauses.
-- **Out-degree statistics**: Mean `9.61` across all 5,013 corpus nodes; mean `14.07` and median `10` among the 3,424 citing nodes; maximum `154` (`DL/T 1424-2024`, Technical supervision code for metal in power grid).
-- **In-degree statistics**: **2,075** corpus nodes (`41.39%`) receive at least one citation from within the corpus; maximum in-degree is **319** (`GB/T 191-2008`, Packaging - Pictorial marking for handling of goods).
+- **Out-degree statistics**: Mean `9.60` across all 5,013 corpus nodes; mean `14.06` and median `10` among the 3,424 citing nodes; maximum `154` (`DL/T 1424-2024`, Technical supervision code for metal in power grid).
+- **In-degree statistics**: **2,080** corpus nodes (`41.49%`) receive at least one citation from within the corpus; maximum in-degree is **319** (`GB/T 191-2008`, Packaging - Pictorial marking for handling of goods).
 
 ### 2.1 Top 10 Standards by Out-Degree (Highest Normative Dependency Footprint)
 
@@ -36,8 +36,8 @@ Standards with the highest outgoing citation counts are system-level technical c
 | 6 | `GB/T 19212.1-2023` | `GB/T` | 109 | 9 | Safety of transformers, reactors, power supply units - Part 1: General requirements |
 | 7 | `Q/GDW 13263.1-2019` | `Q/GDW` | 100 | 9 | Purchasing standard for electric power fittings in transmission lines - Part 1 |
 | 8 | `Q/GDW 13264.1-2019` | `Q/GDW` | 99 | 1 | Purchasing standard for odd electric power fittings in transmission lines - Part 1 |
-| 9 | `TB/T 3597-2024` | `TB/T` | 99 | 0 | Suburban railway EMU |
-| 10 | `GB/T 44991-2025` | `GB/T` | 97 | 1 | Railway applications - Testing of rolling stock before entry into service |
+| 9 | `GB/T 44991-2025` | `GB/T` | 97 | 1 | Railway applications - Testing of rolling stock before entry into service |
+| 10 | `TB/T 3597-2024` | `TB/T` | 97 | 0 | Suburban railway EMU |
 
 ### 2.2 Top 10 Standards by Directed PageRank (`d = 0.85`)
 
@@ -45,52 +45,52 @@ PageRank diverges meaningfully from raw `in_degree` because it weights citations
 
 | Rank | Standard | Body | PageRank | In-Degree | In Corpus | Engineering Role |
 |---:|---|---|---:|---:|---|---|
-| 1 | `IEC 60050` | `IEC` | 0.002828 | 110 | No | International Electrotechnical Vocabulary (cited by foundational HV/EMC specs) |
-| 2 | `GB/T 16927.1-2011` | `GB/T` | 0.001478 | 216 | Yes | High-voltage test techniques - Part 1: General definitions and test requirements |
-| 3 | `GB/T 191-2008` | `GB/T` | 0.001268 | 319 | Yes | Packaging - Pictorial marking for handling of goods |
-| 4 | `GB/T 4208-2017` | `GB/T` | 0.000997 | 277 | Yes | Degrees of protection provided by enclosure (IP code) |
-| 5 | `Q/GDW 13088.1-2018` | `Q/GDW` | 0.000981 | 19 | Yes | Purchasing standard for 12kV~40.5kV HV metal-enclosed switchgear - Part 1 |
-| 6 | `IEC 60060-1` | `IEC` | 0.000964 | 115 | No | High-voltage test techniques - Part 1 (international counterpart of GB/T 16927.1) |
-| 7 | `GB/T 2423.2` | `GB/T` | 0.000840 | 236 | No | Environmental testing - Dry heat |
-| 8 | `GB/T 2423.1` | `GB/T` | 0.000834 | 229 | No | Environmental testing - Cold |
-| 9 | `TB/T 2074-2020` | `TB/T` | 0.000806 | 76 | Yes | Test methods of fittings for electrified railway OCS |
-| 10 | `TB/T 2073-2020` | `TB/T` | 0.000803 | 74 | Yes | Technical specification of fittings for electrified railway OCS |
+| 1 | `IEC 60050` | `IEC` | 0.002839 | 110 | No | International Electrotechnical Vocabulary (cited by foundational HV/EMC specs) |
+| 2 | `GB/T 16927.1-2011` | `GB/T` | 0.001486 | 217 | Yes | High-voltage test techniques - Part 1: General definitions and test requirements |
+| 3 | `GB/T 191-2008` | `GB/T` | 0.001272 | 319 | Yes | Packaging - Pictorial marking for handling of goods |
+| 4 | `GB/T 4208-2017` | `GB/T` | 0.001000 | 277 | Yes | Degrees of protection provided by enclosure (IP code) |
+| 5 | `Q/GDW 13088.1-2018` | `Q/GDW` | 0.000984 | 19 | Yes | Purchasing standard for 12kV~40.5kV HV metal-enclosed switchgear - Part 1 |
+| 6 | `IEC 60060-1` | `IEC` | 0.000967 | 115 | No | High-voltage test techniques - Part 1 (international counterpart of GB/T 16927.1) |
+| 7 | `GB/T 2423.2` | `GB/T` | 0.000843 | 236 | No | Environmental testing - Dry heat |
+| 8 | `GB/T 2423.1` | `GB/T` | 0.000836 | 229 | No | Environmental testing - Cold |
+| 9 | `TB/T 2074-2020` | `TB/T` | 0.000808 | 76 | Yes | Test methods of fittings for electrified railway OCS |
+| 10 | `TB/T 2073-2020` | `TB/T` | 0.000805 | 74 | Yes | Technical specification of fittings for electrified railway OCS |
 
 Notice how `TB/T 2074-2020` (`in_degree = 76`) and `TB/T 2073-2020` (`in_degree = 74`) rank #9 and #10 globally in PageRank: they sit at the center of the 24-part `TB/T 2075` overhead contact system fittings series and mutual catenary cross-references.
 
 ## 3. Cross-Issuing-Body Citation Flows & International Reliance
 
-Across all **48,167** directed citation edges:
-- **38,593 edges (`80.12%`)** target Chinese standards (`GB/T`: 26,253; `DL/T`: 3,765; `GB`: 3,653; `TB/T`: 2,524; `JB/T`: 1,124; `Q/GDW`: 555; `NB/T`: 254; plus 15 other Chinese bodies).
-- **9,574 edges (`19.88%`)** directly cite international or foreign standards (`IEC`: 7,160; `ISO`: 1,890; `EN`: 301; `IEEE`: 127; `IEC/TS`: 81; `DIN EN`: 6; `BS EN`: 4; `CEN/TS`: 2; `IEC/TR`: 2; `ENV`: 1).
+Across all **48,145** directed citation edges:
+- **38,580 edges (`80.13%`)** target Chinese standards (`GB/T`: 26,248; `DL/T`: 3,772; `GB`: 3,649; `TB/T`: 2,523; `JB/T`: 1,124; `Q/GDW`: 555; `NB/T`: 254; plus 14 other Chinese bodies).
+- **9,565 edges (`19.87%`)** directly cite international or foreign standards (`IEC`: 7,103; `ISO`: 1,890; `EN`: 300; `IEC/TS`: 130; `IEEE`: 127; `DIN EN`: 6; `BS EN`: 4; `CEN/TS`: 2; `IEC/TR`: 2; `ENV`: 1).
 
 ### Top 15 Source-to-Target Issuing-Body Citation Channels
 
 | Source Body | Target Body | Directed Edges | Interpretation |
 |---|---|---:|---|
-| `GB/T` | `GB/T` | 11,479 | Intra-national technical foundation network |
-| `TB/T` | `GB/T` | 6,250 | Railway product specs relying on national test/material/EMC standards |
-| `GB/T` | `IEC` | 4,590 | Direct normative references from national standards to IEC |
-| `DL/T` | `GB/T` | 2,961 | Electric power industry codes building on national GB/T standards |
-| `TB/T` | `TB/T` | 2,022 | Intra-railway subsystem interdependence (OCS, signaling, rolling stock) |
+| `GB/T` | `GB/T` | 11,478 | Intra-national technical foundation network |
+| `TB/T` | `GB/T` | 6,248 | Railway product specs relying on national test/material/EMC standards |
+| `GB/T` | `IEC` | 4,545 | Direct normative references from national standards to IEC |
+| `DL/T` | `GB/T` | 2,999 | Electric power industry codes building on national GB/T standards |
+| `TB/T` | `TB/T` | 2,021 | Intra-railway subsystem interdependence (OCS, signaling, rolling stock) |
 | `Q/GDW` | `GB/T` | 2,018 | State Grid procurement standards referencing GB/T test frameworks |
-| `DL/T` | `DL/T` | 1,461 | Intra-power-sector testing and grid operations codes |
-| `TB/T` | `IEC` | 1,086 | Direct railway normative dependence on IEC electrotechnical standards |
-| `Q/GDW` | `GB` | 1,068 | Mandatory safety/insulation compliance in State Grid purchasing specs |
+| `DL/T` | `DL/T` | 1,464 | Intra-power-sector testing and grid operations codes |
+| `TB/T` | `IEC` | 1,081 | Direct railway normative dependence on IEC electrotechnical standards |
+| `Q/GDW` | `GB` | 1,066 | Mandatory safety/insulation compliance in State Grid purchasing specs |
 | `T/CEC` | `GB/T` | 1,038 | China Electricity Council association standards referencing GB/T |
 | `GB/T` | `GB` | 1,008 | Recommended national standards citing mandatory national safety codes |
+| `Q/GDW` | `DL/T` | 973 | State Grid specs referencing NEA power sector standards |
 | `GB/T` | `DL/T` | 968 | National standards cross-referencing power industry specifications |
-| `Q/GDW` | `DL/T` | 967 | State Grid specs referencing NEA power sector standards |
 | `TB/T` | `ISO` | 898 | Railway mechanical, welding, elastomer, and metrology citations to ISO |
 | `GB/T` | `ISO` | 689 | National standards referencing ISO mechanical and quality standards |
 
-Notice the asymmetry between `TB/T -> GB/T` (`6,250` edges) and `TB/T -> TB/T` (`2,022` edges): Chinese railway industry standards cite national `GB/T` standards more than **3 times as often** as they cite other `TB/T` standards, and they directly cite `IEC` (`1,086`) and `ISO` (`898`) in nearly 18% of their total outgoing references.
+Notice the asymmetry between `TB/T -> GB/T` (`6,248` edges) and `TB/T -> TB/T` (`2,021` edges): Chinese railway industry standards cite national `GB/T` standards more than **3 times as often** as they cite other `TB/T` standards, and they directly cite `IEC` (`1,081`) and `ISO` (`898`) in 17.83% of their total outgoing references (`11,099`).
 
 ## 4. Top 5 Strongly Connected Engineering Cores (Mutual Citation Clusters)
 
-Because all external targets have `out_degree = 0`, all **83 non-trivial strongly connected components (SCCs)** reside strictly inside the 5,013-node corpus. The five largest SCCs cleanly delineate China's five most tightly coupled railway and power engineering subsystems:
+Because all external targets have `out_degree = 0`, all **82 non-trivial strongly connected components (SCCs)** reside strictly inside the 5,013-node corpus. The five largest SCCs cleanly delineate China's five most tightly coupled railway and power engineering subsystems:
 
-1. **SCC #1 (99 standards): High-Voltage Switchgear, Transformers, Insulation Coordination & Dielectric Testing Core**
+1. **SCC #1 (101 standards): High-Voltage Switchgear, Transformers, Insulation Coordination & Dielectric Testing Core**
    - Anchored by `GB/T 1094.1` through `.16` (power transformers), `GB/T 11022-2020` (HV switchgear common spec), `GB/T 16927.1` through `.4` (HV test techniques), `GB 311.1-2012` / `GB/T 311.2-2013` (insulation coordination), `GB/T 26218.1` through `.3` (polluted insulator sizing), `GB/T 1984-2024` (HV AC circuit breakers), `GB/T 3906-2020`, `GB/T 7674-2020` (GIS), `GB/T 4109-2022` (bushings), `GB/T 3048` (cable electrical tests), `GB/T 14048` (LV switchgear), and `GB/T 7251` (switchgear assemblies).
 2. **SCC #2 (24 standards): Renewables & Energy Storage Grid-Integration Core**
    - Anchored by `GB/T 19963.1-2021` (wind farm grid connection), `GB/T 19964-2024` (PV power station grid connection), `GB/T 36547-2024` / `GB/T 36548-2024` (electrochemical energy storage grid integration), `GB/T 31464-2022` (grid operation code), `GB/T 32900-2025`, `NB/T 32004-2018`, and `DL/T 584-2017`.

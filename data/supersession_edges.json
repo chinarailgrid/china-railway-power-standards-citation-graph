@@ -576,7 +576,7 @@
       "relation_source": "replaces",
       "older_status": "not_in_corpus",
       "newer_status": "active",
-      "std_type": "DL"
+      "std_type": "DL/T"
     },
     {
       "older_code": "DL/T 1663-2016",
@@ -1392,7 +1392,7 @@
       "relation_source": "replaces",
       "older_status": "not_in_corpus",
       "newer_status": "active",
-      "std_type": "DL"
+      "std_type": "DL/T"
     },
     {
       "older_code": "DL/T 649-2014",
@@ -2180,7 +2180,7 @@
     },
     {
       "older_code": "GB 12668.3-2003",
-      "newer_code": "GB 12668.3/2012",
+      "newer_code": "GB 12668.3-2012",
       "relation_source": "replaces",
       "older_status": "not_in_corpus",
       "newer_status": "active",
@@ -2228,7 +2228,7 @@
     },
     {
       "older_code": "GB 13539.1-2008",
-      "newer_code": "GB 13539.1/2015",
+      "newer_code": "GB 13539.1-2015",
       "relation_source": "replaces",
       "older_status": "not_in_corpus",
       "newer_status": "active",
@@ -2324,7 +2324,7 @@
     },
     {
       "older_code": "GB 14711-2006",
-      "newer_code": "GB 14711/2013",
+      "newer_code": "GB 14711-2013",
       "relation_source": "replaces",
       "older_status": "not_in_corpus",
       "newer_status": "active",
@@ -2582,7 +2582,7 @@
       "older_code": "GB 30253-2013",
       "newer_code": "GB 30253-2024",
       "relation_source": "replaces",
-      "older_status": "not_in_corpus",
+      "older_status": "active",
       "newer_status": "active",
       "std_type": "GB"
     },

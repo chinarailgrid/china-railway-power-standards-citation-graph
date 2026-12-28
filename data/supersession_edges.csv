@@ -69,7 +69,7 @@ DL/T 1477-2015,DL/T 1477-2024,replaces,not_in_corpus,active,DL/T
 DL/T 1482-2015,DL/T 1482-2023,replaces,not_in_corpus,active,DL/T
 DL/T 1523-2016,DL/T 1523-2023,replaces,not_in_corpus,active,DL/T
 DL/T 1529-2016,DL/T 1529-2024,replaces,not_in_corpus,active,DL/T
-DL/T 1580-2016,DL/T 1580-2021,replaces,not_in_corpus,active,DL
+DL/T 1580-2016,DL/T 1580-2021,replaces,not_in_corpus,active,DL/T
 DL/T 1663-2016,DL/T 1663-2023,replaces,not_in_corpus,active,DL/T
 DL/T 1839.2-2018,DL/T 1839.2-2024,replaces,not_in_corpus,active,DL/T
 DL/T 1853-2018,DL/T 1853-2024,replaces,not_in_corpus,active,DL/T
@@ -171,7 +171,7 @@ DL/T 619-2012,DL/T 619-2024,replaces,not_in_corpus,active,DL/T
 DL/T 624-2010,DL/T 624-2023,replaces,not_in_corpus,active,DL/T
 DL/T 626-2015,DL/T 626-2024,replaces,not_in_corpus,active,DL/T
 DL/T 640-1997,DL/T 640-2019,replaces,not_in_corpus,active,DL/T
-DL/T 646-2012,DL/T 646-2021,replaces,not_in_corpus,active,DL
+DL/T 646-2012,DL/T 646-2021,replaces,not_in_corpus,active,DL/T
 DL/T 649-2014,DL/T 649-2023,replaces,not_in_corpus,active,DL/T
 DL/T 651-1998,DL/T 651-2017,replaces,not_in_corpus,active,DL/T
 DL/T 653-2009,DL/T 653-2023,replaces,not_in_corpus,active,DL/T
@@ -270,13 +270,13 @@ GB 12527-1990,GB/T 12527-2008,replaces,not_in_corpus,active,GB/T
 GB 12528.1-1990,GB/T 12528-2008,replaces,not_in_corpus,active,GB/T
 GB 12528.11-2003,GB/T 12528-2008,replaces,not_in_corpus,active,GB/T
 GB 12666.2-1990,GB/T 18380.2-2001,replaces,not_in_corpus,superseded,GB/T
-GB 12668.3-2003,GB 12668.3/2012,replaces,not_in_corpus,active,GB
+GB 12668.3-2003,GB 12668.3-2012,replaces,not_in_corpus,active,GB
 GB 12744-1991,GB/T 8287.1-2008,replaces,not_in_corpus,active,GB/T
 GB 12744-1991,GB/T 8287.2-2008,replaces,not_in_corpus,active,GB/T
 GB 12791-1991,GB 12791-2006,replaces,not_in_corpus,active,GB
 GB 13395-1992,GB/T 13395-2008,replaces,not_in_corpus,active,GB/T
 GB 13398-2003,GB 13398-2008,replaces,not_in_corpus,active,GB
-GB 13539.1-2008,GB 13539.1/2015,replaces,not_in_corpus,active,GB
+GB 13539.1-2008,GB 13539.1-2015,replaces,not_in_corpus,active,GB
 GB 1402,GB 1402-1998,replaces,not_in_corpus,superseded,GB
 GB 1402-1998,GB/T 1402-2010,both,superseded,superseded,GB/T
 GB 14048.1-2006,GB/T 14048.1-2012,replaces,not_in_corpus,superseded,GB/T
@@ -288,7 +288,7 @@ GB 14049-1993,GB/T 14049-2008,replaces,not_in_corpus,active,GB/T
 GB 14285-1993,GB/T 14285-2006,replaces,not_in_corpus,superseded,GB/T
 GB 146.1-1983,GB 146.1-2020,replaces,not_in_corpus,active,GB
 GB 146.2-1983,GB 146.2-2020,replaces,not_in_corpus,active,GB
-GB 14711-2006,GB 14711/2013,replaces,not_in_corpus,active,GB
+GB 14711-2006,GB 14711-2013,replaces,not_in_corpus,active,GB
 GB 14892-1994,GB 14892-2006,replaces,not_in_corpus,active,GB
 GB 15166.2-1994,GB/T 15166.2-2008,replaces,not_in_corpus,active,GB/T
 GB 15166.2-1994,GB/T 15166.5-2008,replaces,not_in_corpus,active,GB/T
@@ -320,7 +320,7 @@ GB 2585-1981,GB 2585-2007,replaces,not_in_corpus,active,GB
 GB 25958-2010,GB 18613-2020,replaces,not_in_corpus,active,GB
 GB 2806-81,GB 10069.2-1988,replaces,not_in_corpus,active,GB
 GB 28374-2012,GB 28374-2025,replaces,not_in_corpus,active,GB
-GB 30253-2013,GB 30253-2024,replaces,not_in_corpus,active,GB
+GB 30253-2013,GB 30253-2024,replaces,active,active,GB
 GB 30254-2013,GB 30254-2024,replaces,not_in_corpus,active,GB
 GB 3048.6-83,GB/T 3048.6-1994,replaces,not_in_corpus,superseded,GB/T
 GB 311.1-1997,GB 311.1-2012,replaces,not_in_corpus,active,GB

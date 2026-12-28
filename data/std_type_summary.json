@@ -14,8 +14,8 @@
       "superseded_count": 87,
       "crcc_cited_count": 20,
       "with_en_title_count": 1330,
-      "outgoing_citations": 19703,
-      "incoming_citations": 12459
+      "outgoing_citations": 19696,
+      "incoming_citations": 12464
     },
     {
       "std_type": "TB/T",
@@ -24,18 +24,18 @@
       "superseded_count": 46,
       "crcc_cited_count": 190,
       "with_en_title_count": 723,
-      "outgoing_citations": 11106,
+      "outgoing_citations": 11099,
       "incoming_citations": 2013
     },
     {
       "std_type": "DL/T",
-      "total_standards": 546,
-      "active_count": 543,
+      "total_standards": 548,
+      "active_count": 545,
       "superseded_count": 3,
       "crcc_cited_count": 0,
-      "with_en_title_count": 527,
-      "outgoing_citations": 5392,
-      "incoming_citations": 787
+      "with_en_title_count": 528,
+      "outgoing_citations": 5437,
+      "incoming_citations": 797
     },
     {
       "std_type": "Q/GDW",
@@ -44,8 +44,8 @@
       "superseded_count": 0,
       "crcc_cited_count": 0,
       "with_en_title_count": 427,
-      "outgoing_citations": 5242,
-      "incoming_citations": 215
+      "outgoing_citations": 5239,
+      "incoming_citations": 216
     },
     {
       "std_type": "T/CEC",
@@ -73,9 +73,9 @@
       "active_count": 119,
       "superseded_count": 3,
       "crcc_cited_count": 0,
-      "with_en_title_count": 112,
+      "with_en_title_count": 99,
       "outgoing_citations": 561,
-      "incoming_citations": 83
+      "incoming_citations": 87
     },
     {
       "std_type": "GTJ",
@@ -94,8 +94,8 @@
       "superseded_count": 3,
       "crcc_cited_count": 0,
       "with_en_title_count": 87,
-      "outgoing_citations": 763,
-      "incoming_citations": 1146
+      "outgoing_citations": 762,
+      "incoming_citations": 1158
     },
     {
       "std_type": "TB/T 修改单",
@@ -129,13 +129,13 @@
     },
     {
       "std_type": "IEC",
-      "total_standards": 66,
-      "active_count": 66,
+      "total_standards": 63,
+      "active_count": 63,
       "superseded_count": 0,
       "crcc_cited_count": 0,
-      "with_en_title_count": 29,
-      "outgoing_citations": 95,
-      "incoming_citations": 491
+      "with_en_title_count": 9,
+      "outgoing_citations": 84,
+      "incoming_citations": 442
     },
     {
       "std_type": "GTCC",
@@ -213,7 +213,7 @@
       "active_count": 15,
       "superseded_count": 3,
       "crcc_cited_count": 0,
-      "with_en_title_count": 16,
+      "with_en_title_count": 11,
       "outgoing_citations": 0,
       "incoming_citations": 1
     },
@@ -243,7 +243,7 @@
       "active_count": 14,
       "superseded_count": 0,
       "crcc_cited_count": 0,
-      "with_en_title_count": 6,
+      "with_en_title_count": 2,
       "outgoing_citations": 0,
       "incoming_citations": 0
     },
@@ -273,7 +273,7 @@
       "active_count": 8,
       "superseded_count": 0,
       "crcc_cited_count": 0,
-      "with_en_title_count": 8,
+      "with_en_title_count": 1,
       "outgoing_citations": 0,
       "incoming_citations": 0
     },
@@ -338,6 +338,16 @@
       "incoming_citations": 2
     },
     {
+      "std_type": "IEC/TS",
+      "total_standards": 3,
+      "active_count": 3,
+      "superseded_count": 0,
+      "crcc_cited_count": 0,
+      "with_en_title_count": 0,
+      "outgoing_citations": 11,
+      "incoming_citations": 49
+    },
+    {
       "std_type": "ANSI/ISA",
       "total_standards": 2,
       "active_count": 2,
@@ -356,16 +366,6 @@
       "with_en_title_count": 2,
       "outgoing_citations": 2,
       "incoming_citations": 0
-    },
-    {
-      "std_type": "DL",
-      "total_standards": 2,
-      "active_count": 2,
-      "superseded_count": 0,
-      "crcc_cited_count": 0,
-      "with_en_title_count": 2,
-      "outgoing_citations": 49,
-      "incoming_citations": 10
     },
     {
       "std_type": "GB-DRAFT",
@@ -423,7 +423,7 @@
       "active_count": 1,
       "superseded_count": 0,
       "crcc_cited_count": 0,
-      "with_en_title_count": 1,
+      "with_en_title_count": 0,
       "outgoing_citations": 0,
       "incoming_citations": 0
     },

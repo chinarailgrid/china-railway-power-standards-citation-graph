@@ -8,6 +8,8 @@ Power Technical Standards Citation Graph Open Dataset.
 from __future__ import annotations
 
 import csv
+import datetime
+import importlib.util
 import json
 import re
 import sys
@@ -60,6 +62,21 @@ EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}\b")
 ALLOWED_EMAILS = {"support@chinarailgrid.com"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 CTRL_RE = re.compile(r"[\x00-\x1f\x7f]")
+PREFIX_RE = re.compile(
+    r"^(DIN EN|BS EN|IEC/TS|IEC/TR|CEN/TS|GB/T|GB/Z|TB/T|DL/T|JB/T|NB/T|YB/T|YS/T|CJ/T|CJJ/T|T/CEEIA|T/CEC|Q/GDW|Q/CSG|Q/CR|IEEE|CNAS|GBJ|GBZ|CJJ|ENV|IEC|ISO|GB|TB|DL|EN)(?=[\s\-])"
+)
+EN_BOILERPLATE_RE = re.compile(
+    r"(?:NORME|INTERNATIONAL\s+STANDARD|TECHNICALSPECIFICATION|COPYRIGHT|EDICT OF|NOTICE OF INCORPORATION|By Authority Of|Underwriters Laboratories|Beginn der|Nationaler Anhang|Bahnanwendungen|SLOVENSKI STANDARD|ICS\s+\d|REFERENCE STANDARD FOR|STANDARD SAFETY)"
+)
+EN_BAD_CHARS_RE = re.compile(r"[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef_]")
+ZH_BAD_OCR_RE = re.compile(r"(?:WU|WUI)\b|开本:|印张:")
+
+
+def _canon_key(s: str) -> str:
+    s = s.upper().strip()
+    s = s.replace("IEC-TS", "IEC/TS").replace("IEC TS", "IEC/TS")
+    s = s.replace("IEC-TR", "IEC/TR").replace("IEC TR", "IEC/TR")
+    return re.sub(r"[\s_:/\-]+", "", s)
 
 
 def _csv_str(val) -> str:
@@ -132,6 +149,7 @@ def main() -> int:
 
     node_by_code = {r["code"]: r for r in nodes}
     node_bad = 0
+    node_ocr_bad = 0
     for r in nodes:
         if not r["base_code"].strip() or not r["std_type"].strip() or not r["title_zh"].strip():
             node_bad += 1
@@ -143,9 +161,24 @@ def main() -> int:
             node_bad += 1
         if r["adoption_degree"] not in ("", "IDT", "MOD", "NEQ"):
             node_bad += 1
-        if r["publish_date"] and not DATE_RE.match(r["publish_date"]):
-            node_bad += 1
-        if r["effective_date"] and not DATE_RE.match(r["effective_date"]):
+        pd_d = ed_d = None
+        if r["publish_date"]:
+            if not DATE_RE.match(r["publish_date"]):
+                node_bad += 1
+            else:
+                try:
+                    pd_d = datetime.date.fromisoformat(r["publish_date"])
+                except ValueError:
+                    node_bad += 1
+        if r["effective_date"]:
+            if not DATE_RE.match(r["effective_date"]):
+                node_bad += 1
+            else:
+                try:
+                    ed_d = datetime.date.fromisoformat(r["effective_date"])
+                except ValueError:
+                    node_bad += 1
+        if pd_d and ed_d and pd_d > ed_d:
             node_bad += 1
         try:
             yr = int(r["year"])
@@ -157,10 +190,21 @@ def main() -> int:
             node_bad += 1
         if not r["chinarailgrid_url"].startswith("https://www.chinarailgrid.com/standards"):
             node_bad += 1
-    if node_bad:
-        fail(f"standards_nodes.csv: {node_bad} field constraint violations")
+        # Residual OCR / boilerplate / prefix consistency checks
+        if r["std_type"] != "EU-TSI" and re.search(r"/(?:19[5-9]\d|20[0-2]\d)$", r["code"]):
+            node_ocr_bad += 1
+        if re.search(r"-(\d{4})-\1$", r["code"]):
+            node_ocr_bad += 1
+        if (r["std_type"] == "DL" and r["code"].startswith("DL/T")) or (r["std_type"] == "IEC" and r["code"].startswith("IEC/TS")):
+            node_ocr_bad += 1
+        if r["title_en"] and (EN_BOILERPLATE_RE.search(r["title_en"]) or EN_BAD_CHARS_RE.search(r["title_en"])):
+            node_ocr_bad += 1
+        if ZH_BAD_OCR_RE.search(r["title_zh"]):
+            node_ocr_bad += 1
+    if node_bad or node_ocr_bad:
+        fail(f"standards_nodes.csv: constraint_violations={node_bad}, ocr_or_boilerplate_violations={node_ocr_bad}")
     else:
-        ok("standards_nodes.csv: dates, years, enums, degrees, PageRank, and URLs valid")
+        ok("standards_nodes.csv: calendar dates, years, enums, degrees, PageRank, URLs, and bilingual OCR hygiene valid")
 
     # 3. Validate citation_edges invariants (zero self-loops, zero duplicates, FK integrity, degree conservation)
     edge_pairs: set[tuple[str, str]] = set()
@@ -168,16 +212,40 @@ def main() -> int:
     dup_edges = 0
     orphan_sources = 0
     short_targets = 0
+    edge_ocr_bad = 0
     edge_out_deg: Counter[str] = Counter()
+    code_by_canon = {_canon_key(r["code"]): r["code"] for r in nodes}
+    fam_nodes: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for r in nodes:
+        fam_nodes[_canon_key(r["base_code"])].append(r)
+    fam_canon = {
+        k: sorted(v, key=lambda r: (0 if r["status"] == "active" else 1, -int(r["year"]), r["code"]))[0]["code"]
+        for k, v in fam_nodes.items()
+    }
+    res_mismatch = 0
+    edge_in_deg: Counter[str] = Counter()
     for e in edges:
         sc, sb = e["source_code"], e["source_base_code"]
         tc, tb = e["target_code"], e["target_base_code"]
+        tst = e["target_std_type"]
         if sc not in node_by_code:
             orphan_sources += 1
         if len(tc) < 4 or not re.search(r"[A-Za-z]", tc) or not re.search(r"\d", tc):
             short_targets += 1
-        if sc.upper() == tc.upper() or sb.upper() == tb.upper():
+        if sc.upper() == tc.upper() or sb.upper() == tb.upper() or _canon_key(sb) == _canon_key(tb):
             self_loops += 1
+        if re.search(r"\s+:", tc):
+            edge_ocr_bad += 1
+        rest = tc[len(tst):].strip()
+        if re.match(r"^.+?\s+(?:19[5-9]\d|20[0-2]\d)$", rest):
+            edge_ocr_bad += 1
+        if tst not in ("IEEE", "CNAS") and re.search(r"\d[IOl]|[IOl]\d|\.[IOl]", rest):
+            edge_ocr_bad += 1
+        if re.search(r"\d{6,}|\.\d{5,}", tc) and tc != "EN 187200":
+            edge_ocr_bad += 1
+        m_pref = PREFIX_RE.match(tc)
+        if not m_pref or m_pref.group(1) != tst:
+            edge_ocr_bad += 1
         key = (sc, tb.upper())
         if key in edge_pairs:
             dup_edges += 1
@@ -186,26 +254,34 @@ def main() -> int:
         if e["target_in_corpus"] not in ("true", "false") or e["target_is_international"] not in ("true", "false"):
             fail(f"citation_edges.csv: invalid boolean flag on {sc} -> {tc}")
             break
+        ck_tc, ck_tb = _canon_key(tc), _canon_key(tb)
+        resolved = code_by_canon.get(ck_tc) or fam_canon.get(ck_tb)
+        if (resolved is not None) != (e["target_in_corpus"] == "true"):
+            res_mismatch += 1
+        if resolved is not None:
+            edge_in_deg[resolved] += 1
 
-    if self_loops or dup_edges or orphan_sources or short_targets:
+    if self_loops or dup_edges or orphan_sources or short_targets or edge_ocr_bad or res_mismatch:
         fail(
             f"citation_edges.csv: self_loops={self_loops}, dup_edges={dup_edges}, "
-            f"orphan_sources={orphan_sources}, malformed_targets={short_targets}"
+            f"orphan_sources={orphan_sources}, malformed_targets={short_targets}, "
+            f"ocr_or_prefix_bad={edge_ocr_bad}, target_in_corpus_mismatch={res_mismatch}"
         )
     else:
-        ok(f"citation_edges.csv: 0 self-loops, 0 duplicates, 0 orphan sources, 0 malformed targets")
+        ok("citation_edges.csv: 0 self-loops, 0 duplicates, 0 orphans, 0 OCR/prefix defects, 100% resolution parity")
 
     # Degree conservation checks
     sum_node_out = sum(int(r["out_degree"]) for r in nodes)
     sum_node_in = sum(int(r["in_degree"]) for r in nodes)
     in_corpus_edge_count = sum(1 for e in edges if e["target_in_corpus"] == "true")
     out_deg_mismatches = sum(1 for r in nodes if int(r["out_degree"]) != edge_out_deg[r["code"]])
+    in_deg_mismatches = sum(1 for r in nodes if int(r["in_degree"]) != edge_in_deg[r["code"]])
     if sum_node_out != len(edges) or out_deg_mismatches != 0:
         fail(f"Out-degree mismatch: sum(nodes.out_degree)={sum_node_out}, edges={len(edges)}, mismatches={out_deg_mismatches}")
-    elif sum_node_in != in_corpus_edge_count:
-        fail(f"In-degree mismatch: sum(nodes.in_degree)={sum_node_in}, in_corpus_edges={in_corpus_edge_count}")
+    elif sum_node_in != in_corpus_edge_count or in_deg_mismatches != 0:
+        fail(f"In-degree mismatch: sum(nodes.in_degree)={sum_node_in}, in_corpus_edges={in_corpus_edge_count}, mismatches={in_deg_mismatches}")
     else:
-        ok(f"Degree conservation exact: out={sum_node_out:,} == edges, in_corpus_in={sum_node_in:,} == in_corpus_edges")
+        ok(f"Degree conservation exact: out={sum_node_out:,} == edges, in_corpus_in={sum_node_in:,} == in_corpus_edges (0 per-node mismatches)")
 
     # 4. Validate supersession_edges DAG (zero duplicates, zero self-edges, zero cycles)
     sup_pairs: set[tuple[str, str]] = set()
@@ -412,6 +488,18 @@ def main() -> int:
         fail("Expected https://isot.si/ attribution missing from README.md or scripts/sync_mirrors.py")
     else:
         ok("Attribution link https://isot.si/ verified in README.md and scripts/sync_mirrors.py")
+
+    # 11. Validate Hugging Face DatasetCard YAML & Kaggle metadata schema via sync_mirrors.py
+    try:
+        spec = importlib.util.spec_from_file_location("sync_mirrors", ROOT / "scripts" / "sync_mirrors.py")
+        sm = importlib.util.module_from_spec(spec)
+        assert spec and spec.loader
+        spec.loader.exec_module(sm)
+        sm.validate_hf_dry_run()
+        sm.validate_kaggle_dry_run()
+        ok("Mirror schemas valid: HF DatasetCard YAML & Kaggle title/subtitle/frequency/keywords/resources verified")
+    except Exception as exc:
+        fail(f"Mirror schema validation failed: {exc}")
 
     if errors:
         print(f"\nValidation FAILED with {errors} error(s).")

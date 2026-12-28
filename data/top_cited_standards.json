@@ -16,7 +16,7 @@
       "title_zh": "包装储运图示标志",
       "in_degree": 319,
       "out_degree": 0,
-      "pagerank": 0.00126803,
+      "pagerank": 0.00127207,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20191-2008"
@@ -30,7 +30,7 @@
       "title_zh": "外壳防护等级(IP 代码)",
       "in_degree": 277,
       "out_degree": 7,
-      "pagerank": 0.00099706,
+      "pagerank": 0.00099971,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204208-2017"
@@ -44,7 +44,7 @@
       "title_zh": "",
       "in_degree": 236,
       "out_degree": 0,
-      "pagerank": 0.00084047,
+      "pagerank": 0.00084274,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.2"
@@ -58,7 +58,7 @@
       "title_zh": "",
       "in_degree": 229,
       "out_degree": 0,
-      "pagerank": 0.00083413,
+      "pagerank": 0.00083639,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.1"
@@ -70,9 +70,9 @@
       "std_type": "GB/T",
       "title_en": "High-voltage test techniques - Part 1: General definitions and test requirements",
       "title_zh": "高电压试验技术第 1 部分: 一般定义及试验要求",
-      "in_degree": 216,
+      "in_degree": 217,
       "out_degree": 17,
-      "pagerank": 0.00147783,
+      "pagerank": 0.00148628,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2016927.1-2011"
@@ -86,7 +86,7 @@
       "title_zh": "电磁兼容试验和测量技术静电放电抗扰度试验",
       "in_degree": 185,
       "out_degree": 3,
-      "pagerank": 0.00054765,
+      "pagerank": 0.00054946,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.2-2018"
@@ -100,7 +100,7 @@
       "title_zh": "",
       "in_degree": 174,
       "out_degree": 0,
-      "pagerank": 0.00054614,
+      "pagerank": 0.00054804,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.4"
@@ -114,7 +114,7 @@
       "title_zh": "电磁兼容试验和测量技术浪涌(冲击)抗扰度试验",
       "in_degree": 170,
       "out_degree": 1,
-      "pagerank": 0.00055869,
+      "pagerank": 0.00056052,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.5-2019"
@@ -128,7 +128,7 @@
       "title_zh": "电磁兼容试验和测量技术电快速瞬变脉冲群抗扰度试验",
       "in_degree": 164,
       "out_degree": 2,
-      "pagerank": 0.00049959,
+      "pagerank": 0.00050127,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.4-2018"
@@ -142,7 +142,7 @@
       "title_zh": "电磁兼容试验和测量技术射频电磁场辐射抗扰度试验",
       "in_degree": 163,
       "out_degree": 2,
-      "pagerank": 0.00050417,
+      "pagerank": 0.00050558,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.3-2016"
@@ -156,7 +156,7 @@
       "title_zh": "Degrees of protection provided by enclosures (IP Code) - Edition 2.2 (Consolidated version)",
       "in_degree": 156,
       "out_degree": 5,
-      "pagerank": 0.00055617,
+      "pagerank": 0.00055775,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060529-2013"
@@ -170,7 +170,7 @@
       "title_zh": "轨道交通 机车车辆设备 冲击和振动试验",
       "in_degree": 154,
       "out_degree": 0,
-      "pagerank": 0.00061451,
+      "pagerank": 0.00061621,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2021563-2018"
@@ -184,7 +184,7 @@
       "title_zh": "",
       "in_degree": 142,
       "out_degree": 0,
-      "pagerank": 0.0005433,
+      "pagerank": 0.00054479,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2013384"
@@ -198,7 +198,7 @@
       "title_zh": "电磁兼容试验和测量技术工频磁场抗扰度试验",
       "in_degree": 137,
       "out_degree": 2,
-      "pagerank": 0.00046069,
+      "pagerank": 0.00046236,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.8-2006"
@@ -212,7 +212,7 @@
       "title_zh": "电磁兼容试验和测量技术射频场感应的传导骚扰抗扰度",
       "in_degree": 125,
       "out_degree": 1,
-      "pagerank": 0.00037217,
+      "pagerank": 0.00037352,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.6-2017"
@@ -226,7 +226,7 @@
       "title_zh": "",
       "in_degree": 123,
       "out_degree": 0,
-      "pagerank": 0.0004959,
+      "pagerank": 0.0004972,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.3"
@@ -240,7 +240,7 @@
       "title_zh": "",
       "in_degree": 118,
       "out_degree": 0,
-      "pagerank": 0.0004018,
+      "pagerank": 0.00040306,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.17"
@@ -254,7 +254,7 @@
       "title_zh": "碳素结构钢",
       "in_degree": 117,
       "out_degree": 31,
-      "pagerank": 0.0003956,
+      "pagerank": 0.00039667,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20700-2006"
@@ -268,7 +268,7 @@
       "title_zh": "",
       "in_degree": 115,
       "out_degree": 0,
-      "pagerank": 0.00096358,
+      "pagerank": 0.00096702,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060060-1"
@@ -282,7 +282,7 @@
       "title_zh": "",
       "in_degree": 114,
       "out_degree": 0,
-      "pagerank": 0.00048114,
+      "pagerank": 0.00048246,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%204208"
@@ -296,7 +296,7 @@
       "title_zh": "",
       "in_degree": 113,
       "out_degree": 0,
-      "pagerank": 0.00060914,
+      "pagerank": 0.00061074,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20860"
@@ -310,7 +310,7 @@
       "title_zh": "",
       "in_degree": 112,
       "out_degree": 0,
-      "pagerank": 0.00053322,
+      "pagerank": 0.00053469,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202828.1"
@@ -324,7 +324,7 @@
       "title_zh": "",
       "in_degree": 111,
       "out_degree": 0,
-      "pagerank": 0.00041246,
+      "pagerank": 0.00041355,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.10"
@@ -338,7 +338,7 @@
       "title_zh": "",
       "in_degree": 110,
       "out_degree": 0,
-      "pagerank": 0.00282824,
+      "pagerank": 0.00283898,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060050"
@@ -352,7 +352,7 @@
       "title_zh": "金属材料拉伸试验第1部分：室温试验方法",
       "in_degree": 109,
       "out_degree": 13,
-      "pagerank": 0.00056706,
+      "pagerank": 0.00056858,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20228.1-2010"
@@ -366,7 +366,7 @@
       "title_zh": "轨道交通 电磁兼容 第3-2部分：机车车辆 设备",
       "in_degree": 109,
       "out_degree": 0,
-      "pagerank": 0.00041918,
+      "pagerank": 0.00042117,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2024338.4-2018"
@@ -380,13 +380,27 @@
       "title_zh": "",
       "in_degree": 106,
       "out_degree": 0,
-      "pagerank": 0.00040984,
+      "pagerank": 0.00041099,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061373"
     },
     {
       "rank": 28,
+      "code": "GB/T 1804",
+      "base_code": "GB/T 1804",
+      "std_type": "GB/T",
+      "title_en": "",
+      "title_zh": "",
+      "in_degree": 103,
+      "out_degree": 0,
+      "pagerank": 0.00046218,
+      "in_corpus": false,
+      "crcc_cited": false,
+      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201804"
+    },
+    {
+      "rank": 29,
       "code": "GB/T 699-2015",
       "base_code": "GB/T 699",
       "std_type": "GB/T",
@@ -394,24 +408,10 @@
       "title_zh": "优质碳素结构钢",
       "in_degree": 103,
       "out_degree": 42,
-      "pagerank": 0.00035822,
+      "pagerank": 0.00035931,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20699-2015"
-    },
-    {
-      "rank": 29,
-      "code": "GB/T 1804",
-      "base_code": "GB/T 1804",
-      "std_type": "GB/T",
-      "title_en": "",
-      "title_zh": "",
-      "in_degree": 102,
-      "out_degree": 0,
-      "pagerank": 0.00045986,
-      "in_corpus": false,
-      "crcc_cited": false,
-      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201804"
     },
     {
       "rank": 30,
@@ -422,7 +422,7 @@
       "title_zh": "电气装置安装工程 电气设备交接试验标准",
       "in_degree": 101,
       "out_degree": 0,
-      "pagerank": 0.00051784,
+      "pagerank": 0.0005192,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2050150-2016"
@@ -436,7 +436,7 @@
       "title_zh": "轨道交通 机车车辆电子装置",
       "in_degree": 101,
       "out_degree": 0,
-      "pagerank": 0.00045037,
+      "pagerank": 0.00045244,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2025119-2021"
@@ -450,7 +450,7 @@
       "title_zh": "",
       "in_degree": 99,
       "out_degree": 0,
-      "pagerank": 0.00038205,
+      "pagerank": 0.00038338,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=ISO%20780"
@@ -464,7 +464,7 @@
       "title_zh": "电磁兼容试验和测量技术电压暂降、短时中断和电压变化的抗扰度试验",
       "in_degree": 98,
       "out_degree": 5,
-      "pagerank": 0.00038073,
+      "pagerank": 0.0003821,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.11-2008"
@@ -478,7 +478,7 @@
       "title_zh": "电能质量公用电网谐波",
       "in_degree": 97,
       "out_degree": 0,
-      "pagerank": 0.00056711,
+      "pagerank": 0.0005686,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014549-1993"
@@ -492,7 +492,7 @@
       "title_zh": "电磁兼容试验和测量技术脉冲磁场抗扰度试验",
       "in_degree": 96,
       "out_degree": 6,
-      "pagerank": 0.00028442,
+      "pagerank": 0.00028517,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.9-2011"
@@ -506,7 +506,7 @@
       "title_zh": "继电保护和安全自动装置基本试验方法",
       "in_degree": 94,
       "out_degree": 33,
-      "pagerank": 0.00034739,
+      "pagerank": 0.00034831,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%207261-2016"
@@ -520,7 +520,7 @@
       "title_zh": "绝缘配合第1部分:定义、原则和规则",
       "in_degree": 92,
       "out_degree": 13,
-      "pagerank": 0.00068349,
+      "pagerank": 0.00068617,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%20311.1-2012"
@@ -534,7 +534,7 @@
       "title_zh": "",
       "in_degree": 89,
       "out_degree": 0,
-      "pagerank": 0.00032944,
+      "pagerank": 0.0003304,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060068-2-2"
@@ -548,7 +548,7 @@
       "title_zh": "高电压试验技术局部放电测量",
       "in_degree": 87,
       "out_degree": 5,
-      "pagerank": 0.00054844,
+      "pagerank": 0.00055079,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%207354-2018"
@@ -562,7 +562,7 @@
       "title_zh": "",
       "in_degree": 87,
       "out_degree": 0,
-      "pagerank": 0.00035553,
+      "pagerank": 0.00035652,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20231.1"
@@ -576,7 +576,7 @@
       "title_zh": "",
       "in_degree": 87,
       "out_degree": 0,
-      "pagerank": 0.00027433,
+      "pagerank": 0.00027505,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2011287"
@@ -590,7 +590,7 @@
       "title_zh": "高压交流开关设备和控制设备标准的共用技术要求",
       "in_degree": 82,
       "out_degree": 81,
-      "pagerank": 0.00063523,
+      "pagerank": 0.0006372,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2011022-2020"
@@ -604,7 +604,7 @@
       "title_zh": "电磁兼容试验和测量技术阻尼振荡磁场抗扰度试验",
       "in_degree": 81,
       "out_degree": 1,
-      "pagerank": 0.00024815,
+      "pagerank": 0.0002488,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.10-2017"
@@ -618,7 +618,7 @@
       "title_zh": "高压输变电设备的绝缘配合",
       "in_degree": 80,
       "out_degree": 0,
-      "pagerank": 0.00043034,
+      "pagerank": 0.00043151,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20311.1-1997"
@@ -632,7 +632,7 @@
       "title_zh": "",
       "in_degree": 80,
       "out_degree": 0,
-      "pagerank": 0.00025125,
+      "pagerank": 0.00025191,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014537"
@@ -646,7 +646,7 @@
       "title_zh": "继电保护和安全自动装置技术规程",
       "in_degree": 79,
       "out_degree": 32,
-      "pagerank": 0.0004108,
+      "pagerank": 0.00041188,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014285-2023"
@@ -660,7 +660,7 @@
       "title_zh": "电气化铁路接触网零部件试验方法",
       "in_degree": 76,
       "out_degree": 18,
-      "pagerank": 0.00080607,
+      "pagerank": 0.00080819,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards/tb-t-2074-2020"
@@ -674,7 +674,7 @@
       "title_zh": "",
       "in_degree": 75,
       "out_degree": 0,
-      "pagerank": 0.00030368,
+      "pagerank": 0.00030452,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060068-2-1"
@@ -688,7 +688,7 @@
       "title_zh": "电气化铁路接触网零部件技术条件",
       "in_degree": 74,
       "out_degree": 25,
-      "pagerank": 0.00080294,
+      "pagerank": 0.00080505,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=TB%2FT%202073-2020"
@@ -702,7 +702,7 @@
       "title_zh": "",
       "in_degree": 73,
       "out_degree": 0,
-      "pagerank": 0.0004316,
+      "pagerank": 0.00043292,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.1"
@@ -716,7 +716,7 @@
       "title_zh": "",
       "in_degree": 73,
       "out_degree": 0,
-      "pagerank": 0.00024377,
+      "pagerank": 0.00024445,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060068-2-30"
@@ -730,7 +730,7 @@
       "title_zh": "普通螺纹 公差",
       "in_degree": 72,
       "out_degree": 8,
-      "pagerank": 0.00031718,
+      "pagerank": 0.00031802,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20197-2018"
@@ -740,11 +740,11 @@
       "code": "IEC 60034-1-2010",
       "base_code": "IEC 60034-1",
       "std_type": "IEC",
-      "title_en": "INTERNATIONAL STANDARD",
+      "title_en": "",
       "title_zh": "Rotating electrical machines - Part 1: Rating and performance (对应 GB/T 755)",
       "in_degree": 69,
       "out_degree": 23,
-      "pagerank": 0.00066755,
+      "pagerank": 0.00066967,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060034-1-2010"
@@ -756,9 +756,9 @@
       "std_type": "GB/T",
       "title_en": "",
       "title_zh": "",
-      "in_degree": 68,
+      "in_degree": 69,
       "out_degree": 0,
-      "pagerank": 0.00046329,
+      "pagerank": 0.00046713,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2013498"
@@ -772,7 +772,7 @@
       "title_zh": "",
       "in_degree": 68,
       "out_degree": 0,
-      "pagerank": 0.00034782,
+      "pagerank": 0.00034874,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202887"
@@ -786,7 +786,7 @@
       "title_zh": "轨道交通 可靠性、可用性、可维修性和安全性规范及示例",
       "in_degree": 67,
       "out_degree": 0,
-      "pagerank": 0.00028109,
+      "pagerank": 0.00028184,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2021562-2008"
@@ -800,7 +800,7 @@
       "title_zh": "低合金高强度结构钢",
       "in_degree": 67,
       "out_degree": 40,
-      "pagerank": 0.00021049,
+      "pagerank": 0.00021171,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201591-2018"
@@ -814,7 +814,7 @@
       "title_zh": "电能质量供电电压偏差",
       "in_degree": 65,
       "out_degree": 2,
-      "pagerank": 0.00035425,
+      "pagerank": 0.00035519,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2012325-2008"
@@ -828,7 +828,7 @@
       "title_zh": "",
       "in_degree": 64,
       "out_degree": 0,
-      "pagerank": 0.00048626,
+      "pagerank": 0.00048753,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2022239"
@@ -842,7 +842,7 @@
       "title_zh": "",
       "in_degree": 63,
       "out_degree": 0,
-      "pagerank": 0.00026915,
+      "pagerank": 0.00026991,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.22"
@@ -856,7 +856,7 @@
       "title_zh": "电能质量三相电压不平衡",
       "in_degree": 63,
       "out_degree": 3,
-      "pagerank": 0.00026415,
+      "pagerank": 0.00026484,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2015543-2008"
@@ -870,7 +870,7 @@
       "title_zh": "电力变压器 第1部分：总则",
       "in_degree": 62,
       "out_degree": 26,
-      "pagerank": 0.00033987,
+      "pagerank": 0.00034077,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201094.1-2013"
@@ -884,7 +884,7 @@
       "title_zh": "",
       "in_degree": 62,
       "out_degree": 0,
-      "pagerank": 0.00028241,
+      "pagerank": 0.00028322,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20229"
@@ -898,7 +898,7 @@
       "title_zh": "",
       "in_degree": 62,
       "out_degree": 0,
-      "pagerank": 0.00024672,
+      "pagerank": 0.00024745,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061000-4-5"
@@ -912,7 +912,7 @@
       "title_zh": "高电压试验技术第 2 部分: 测量系统",
       "in_degree": 61,
       "out_degree": 14,
-      "pagerank": 0.00069338,
+      "pagerank": 0.00069573,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2016927.2-2013"
@@ -926,7 +926,7 @@
       "title_zh": "轨道交通 电磁兼容 第4部分：信号和通信设备的发射与抗扰度",
       "in_degree": 61,
       "out_degree": 0,
-      "pagerank": 0.00041172,
+      "pagerank": 0.00041368,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2024338.5-2018"
@@ -940,7 +940,7 @@
       "title_zh": "金属材料洛氏硬度试验第1部分：试验方法",
       "in_degree": 61,
       "out_degree": 4,
-      "pagerank": 0.00034159,
+      "pagerank": 0.00034253,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20230.1-2018"
@@ -954,7 +954,7 @@
       "title_zh": "旋转电机噪声测定方法及限值 第1部分：旋转电机噪声测定方法",
       "in_degree": 61,
       "out_degree": 45,
-      "pagerank": 0.00031647,
+      "pagerank": 0.00031732,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2010069.1-2006"
@@ -968,7 +968,7 @@
       "title_zh": "",
       "in_degree": 61,
       "out_degree": 0,
-      "pagerank": 0.00024899,
+      "pagerank": 0.00024964,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.5"
@@ -982,7 +982,7 @@
       "title_zh": "",
       "in_degree": 60,
       "out_degree": 0,
-      "pagerank": 0.00021863,
+      "pagerank": 0.0002193,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20528"
@@ -996,7 +996,7 @@
       "title_zh": "轨道交通 机车车辆电气设备 第1部分： 一般使用条件和通用规则",
       "in_degree": 60,
       "out_degree": 0,
-      "pagerank": 0.00021048,
+      "pagerank": 0.00021105,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2021413.1-2018"
@@ -1010,7 +1010,7 @@
       "title_zh": "",
       "in_degree": 60,
       "out_degree": 0,
-      "pagerank": 0.00020777,
+      "pagerank": 0.00020839,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201184"
@@ -1023,8 +1023,8 @@
       "title_en": "",
       "title_zh": "不锈钢棒",
       "in_degree": 60,
-      "out_degree": 76,
-      "pagerank": 0.00020351,
+      "out_degree": 75,
+      "pagerank": 0.00020419,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201220-2007"
@@ -1038,7 +1038,7 @@
       "title_zh": "电能质量电压波动和闪变",
       "in_degree": 58,
       "out_degree": 7,
-      "pagerank": 0.00025319,
+      "pagerank": 0.00025386,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2012326-2008"
@@ -1052,7 +1052,7 @@
       "title_zh": "",
       "in_degree": 58,
       "out_degree": 0,
-      "pagerank": 0.00023979,
+      "pagerank": 0.00024052,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061000-4-4"
@@ -1066,13 +1066,27 @@
       "title_zh": "低压供电系统内设备的绝缘配合 第1部分：原理、要求和试验",
       "in_degree": 58,
       "out_degree": 10,
-      "pagerank": 0.00023032,
+      "pagerank": 0.00023092,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2016935.1-2023"
     },
     {
       "rank": 77,
+      "code": "GB/T 9361",
+      "base_code": "GB/T 9361",
+      "std_type": "GB/T",
+      "title_en": "",
+      "title_zh": "",
+      "in_degree": 58,
+      "out_degree": 0,
+      "pagerank": 0.00022831,
+      "in_corpus": false,
+      "crcc_cited": false,
+      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%209361"
+    },
+    {
+      "rank": 78,
       "code": "GB/T 3098.1-2010",
       "base_code": "GB/T 3098.1",
       "std_type": "GB/T",
@@ -1080,13 +1094,13 @@
       "title_zh": "紧固件机械性能螺栓、螺钉和螺柱",
       "in_degree": 58,
       "out_degree": 49,
-      "pagerank": 0.00022655,
+      "pagerank": 0.00022733,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203098.1-2010"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "code": "IEC 60068-2-11",
       "base_code": "IEC 60068-2-11",
       "std_type": "IEC",
@@ -1094,13 +1108,13 @@
       "title_zh": "",
       "in_degree": 58,
       "out_degree": 0,
-      "pagerank": 0.00021115,
+      "pagerank": 0.00021186,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060068-2-11"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "code": "DL/T 478",
       "base_code": "DL/T 478",
       "std_type": "DL/T",
@@ -1108,13 +1122,13 @@
       "title_zh": "",
       "in_degree": 57,
       "out_degree": 0,
-      "pagerank": 0.00032583,
+      "pagerank": 0.00032668,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20478"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "code": "DL/T 634.5104",
       "base_code": "DL/T 634.5104",
       "std_type": "DL/T",
@@ -1122,24 +1136,10 @@
       "title_zh": "",
       "in_degree": 57,
       "out_degree": 0,
-      "pagerank": 0.00025588,
+      "pagerank": 0.00025655,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20634.5104"
-    },
-    {
-      "rank": 81,
-      "code": "GB/T 9361",
-      "base_code": "GB/T 9361",
-      "std_type": "GB/T",
-      "title_en": "",
-      "title_zh": "",
-      "in_degree": 57,
-      "out_degree": 0,
-      "pagerank": 0.00022645,
-      "in_corpus": false,
-      "crcc_cited": false,
-      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%209361"
     },
     {
       "rank": 82,
@@ -1150,7 +1150,7 @@
       "title_zh": "",
       "in_degree": 57,
       "out_degree": 0,
-      "pagerank": 0.00019889,
+      "pagerank": 0.0001995,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061000-4-2"
@@ -1164,7 +1164,7 @@
       "title_zh": "电力设备预防性试验规程",
       "in_degree": 56,
       "out_degree": 70,
-      "pagerank": 0.00033378,
+      "pagerank": 0.00033466,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20596-2021"
@@ -1178,7 +1178,7 @@
       "title_zh": "电缆的导体",
       "in_degree": 56,
       "out_degree": 0,
-      "pagerank": 0.0002694,
+      "pagerank": 0.00027032,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203956-2008"
@@ -1192,7 +1192,7 @@
       "title_zh": "",
       "in_degree": 56,
       "out_degree": 0,
-      "pagerank": 0.00025748,
+      "pagerank": 0.00025815,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.49"
@@ -1206,7 +1206,7 @@
       "title_zh": "",
       "in_degree": 55,
       "out_degree": 0,
-      "pagerank": 0.00055842,
+      "pagerank": 0.00056086,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060071-1"
@@ -1220,7 +1220,7 @@
       "title_zh": "",
       "in_degree": 55,
       "out_degree": 0,
-      "pagerank": 0.00054231,
+      "pagerank": 0.00054409,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.8"
@@ -1234,7 +1234,7 @@
       "title_zh": "电力变压器第1部分：总则",
       "in_degree": 55,
       "out_degree": 6,
-      "pagerank": 0.00035959,
+      "pagerank": 0.00036054,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%201094.1-2013"
@@ -1248,7 +1248,7 @@
       "title_zh": "电力监控系统网络安全防护导则",
       "in_degree": 55,
       "out_degree": 15,
-      "pagerank": 0.00033607,
+      "pagerank": 0.00033695,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2036572-2018"
@@ -1262,7 +1262,7 @@
       "title_zh": "",
       "in_degree": 55,
       "out_degree": 0,
-      "pagerank": 0.00033327,
+      "pagerank": 0.00033427,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060085"
@@ -1276,7 +1276,7 @@
       "title_zh": "",
       "in_degree": 55,
       "out_degree": 0,
-      "pagerank": 0.00026251,
+      "pagerank": 0.0002632,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204798.2"
@@ -1290,7 +1290,7 @@
       "title_zh": "铸件尺寸公差、几何公差与机械加工余量",
       "in_degree": 55,
       "out_degree": 9,
-      "pagerank": 0.00023031,
+      "pagerank": 0.00023099,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%206414-2017"
@@ -1304,7 +1304,7 @@
       "title_zh": "",
       "in_degree": 55,
       "out_degree": 0,
-      "pagerank": 0.00022322,
+      "pagerank": 0.00022468,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060571"
@@ -1318,7 +1318,7 @@
       "title_zh": "标准轨距铁路限界 第1部分：机车车辆限界",
       "in_degree": 53,
       "out_degree": 1,
-      "pagerank": 0.0003595,
+      "pagerank": 0.00036046,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%20146.1-2020"
@@ -1332,7 +1332,7 @@
       "title_zh": "一般工程用铸造碳钢件",
       "in_degree": 53,
       "out_degree": 30,
-      "pagerank": 0.00021451,
+      "pagerank": 0.00021515,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2011352-2009"
@@ -1346,7 +1346,7 @@
       "title_zh": "",
       "in_degree": 52,
       "out_degree": 0,
-      "pagerank": 0.00039651,
+      "pagerank": 0.00039755,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.95"
@@ -1360,7 +1360,7 @@
       "title_zh": "",
       "in_degree": 52,
       "out_degree": 0,
-      "pagerank": 0.00032753,
+      "pagerank": 0.00032839,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%201094.3"
@@ -1374,7 +1374,7 @@
       "title_zh": "旋转电机 定额与性能",
       "in_degree": 52,
       "out_degree": 38,
-      "pagerank": 0.00030781,
+      "pagerank": 0.00030777,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20755-2025"
@@ -1388,7 +1388,7 @@
       "title_zh": "",
       "in_degree": 52,
       "out_degree": 0,
-      "pagerank": 0.00022243,
+      "pagerank": 0.00022308,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=ISO%202768-1"
@@ -1402,7 +1402,7 @@
       "title_zh": "",
       "in_degree": 52,
       "out_degree": 0,
-      "pagerank": 0.00019804,
+      "pagerank": 0.00019872,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203077"
@@ -1416,7 +1416,7 @@
       "title_zh": "",
       "in_degree": 52,
       "out_degree": 0,
-      "pagerank": 0.0001953,
+      "pagerank": 0.0001959,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061000-4-3"
@@ -1430,7 +1430,7 @@
       "title_zh": "",
       "in_degree": 51,
       "out_degree": 0,
-      "pagerank": 0.00039545,
+      "pagerank": 0.00039694,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060270"
@@ -1444,7 +1444,7 @@
       "title_zh": "",
       "in_degree": 51,
       "out_degree": 0,
-      "pagerank": 0.00024828,
+      "pagerank": 0.00024893,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2013306"
@@ -1458,7 +1458,7 @@
       "title_zh": "电力变压器 第10部分：声级测定",
       "in_degree": 51,
       "out_degree": 18,
-      "pagerank": 0.00024795,
+      "pagerank": 0.0002486,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201094.10-2022"
@@ -1472,7 +1472,7 @@
       "title_zh": "",
       "in_degree": 51,
       "out_degree": 0,
-      "pagerank": 0.0002001,
+      "pagerank": 0.00020064,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204336"
@@ -1486,7 +1486,7 @@
       "title_zh": "",
       "in_degree": 50,
       "out_degree": 0,
-      "pagerank": 0.00036233,
+      "pagerank": 0.0003633,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2010125"
@@ -1500,7 +1500,7 @@
       "title_zh": "",
       "in_degree": 50,
       "out_degree": 0,
-      "pagerank": 0.00020155,
+      "pagerank": 0.00020216,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203512"
@@ -1514,13 +1514,27 @@
       "title_zh": "",
       "in_degree": 50,
       "out_degree": 0,
-      "pagerank": 0.00019758,
+      "pagerank": 0.00019897,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2062236-3-2"
     },
     {
       "rank": 109,
+      "code": "GB/T 17626.12-2013",
+      "base_code": "GB/T 17626.12",
+      "std_type": "GB/T",
+      "title_en": "Electromagnetic compatibility - Testing and measurement techniques - Ring wave immunity test",
+      "title_zh": "电磁兼容试验和测量技术振铃波抗扰度试验",
+      "in_degree": 50,
+      "out_degree": 1,
+      "pagerank": 0.00016776,
+      "in_corpus": true,
+      "crcc_cited": false,
+      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.12-2013"
+    },
+    {
+      "rank": 110,
       "code": "GB/T 26218.1-2010",
       "base_code": "GB/T 26218.1",
       "std_type": "GB/T",
@@ -1528,13 +1542,13 @@
       "title_zh": "污秽条件下使用的高压绝缘子的选择和尺寸确定 第 1 部分：定义、信息和一般原则",
       "in_degree": 49,
       "out_degree": 11,
-      "pagerank": 0.00036654,
+      "pagerank": 0.00036829,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards/gb-t-26218"
     },
     {
-      "rank": 110,
+      "rank": 111,
       "code": "DL/T 995-2016",
       "base_code": "DL/T 995",
       "std_type": "DL/T",
@@ -1542,13 +1556,13 @@
       "title_zh": "继电保护和电网安全自动装置检验规程",
       "in_degree": 49,
       "out_degree": 14,
-      "pagerank": 0.00032029,
+      "pagerank": 0.00032113,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20995-2016"
     },
     {
-      "rank": 111,
+      "rank": 112,
       "code": "GB/T 2900.17",
       "base_code": "GB/T 2900.17",
       "std_type": "GB/T",
@@ -1556,24 +1570,10 @@
       "title_zh": "",
       "in_degree": 49,
       "out_degree": 0,
-      "pagerank": 0.00022613,
+      "pagerank": 0.00022672,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.17"
-    },
-    {
-      "rank": 112,
-      "code": "GB/T 17626.12-2013",
-      "base_code": "GB/T 17626.12",
-      "std_type": "GB/T",
-      "title_en": "Electromagnetic compatibility - Testing and measurement techniques - Ring wave immunity test",
-      "title_zh": "电磁兼容试验和测量技术振铃波抗扰度试验",
-      "in_degree": 49,
-      "out_degree": 1,
-      "pagerank": 0.00016605,
-      "in_corpus": true,
-      "crcc_cited": false,
-      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2017626.12-2013"
     },
     {
       "rank": 113,
@@ -1584,7 +1584,7 @@
       "title_zh": "电力系统安全稳定导则",
       "in_degree": 48,
       "out_degree": 0,
-      "pagerank": 0.00063769,
+      "pagerank": 0.00063936,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2038755-2019"
@@ -1598,7 +1598,7 @@
       "title_zh": "",
       "in_degree": 48,
       "out_degree": 0,
-      "pagerank": 0.00020317,
+      "pagerank": 0.00020374,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%202894"
@@ -1612,7 +1612,7 @@
       "title_zh": "紧固件机械性能螺母",
       "in_degree": 48,
       "out_degree": 33,
-      "pagerank": 0.0001953,
+      "pagerank": 0.00019599,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203098.2-2015"
@@ -1626,7 +1626,7 @@
       "title_zh": "",
       "in_degree": 47,
       "out_degree": 0,
-      "pagerank": 0.0004089,
+      "pagerank": 0.0004101,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061000-4-6"
@@ -1640,7 +1640,7 @@
       "title_zh": "电力变压器 第2部分：液浸式变压器的温升",
       "in_degree": 47,
       "out_degree": 6,
-      "pagerank": 0.00025434,
+      "pagerank": 0.00025501,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%201094.2-2013"
@@ -1654,7 +1654,7 @@
       "title_zh": "",
       "in_degree": 47,
       "out_degree": 0,
-      "pagerank": 0.00021227,
+      "pagerank": 0.00021283,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20196"
@@ -1668,7 +1668,7 @@
       "title_zh": "",
       "in_degree": 47,
       "out_degree": 0,
-      "pagerank": 0.00021002,
+      "pagerank": 0.00021058,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%202536"
@@ -1682,7 +1682,7 @@
       "title_zh": "量度继电器和保护装置第 26 部分:电磁兼容要求",
       "in_degree": 47,
       "out_degree": 16,
-      "pagerank": 0.00019136,
+      "pagerank": 0.00019186,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014598.26-2015"
@@ -1696,7 +1696,7 @@
       "title_zh": "",
       "in_degree": 46,
       "out_degree": 0,
-      "pagerank": 0.00030823,
+      "pagerank": 0.00030905,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards/iec-60076"
@@ -1710,7 +1710,7 @@
       "title_zh": "",
       "in_degree": 46,
       "out_degree": 0,
-      "pagerank": 0.0001839,
+      "pagerank": 0.00018443,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2020066"
@@ -1724,7 +1724,7 @@
       "title_zh": "球墨铸铁件",
       "in_degree": 46,
       "out_degree": 34,
-      "pagerank": 0.00016136,
+      "pagerank": 0.00016192,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201348-2019"
@@ -1738,7 +1738,7 @@
       "title_zh": "",
       "in_degree": 45,
       "out_degree": 0,
-      "pagerank": 0.0007667,
+      "pagerank": 0.00076872,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=Q%2FGDW%201799.1"
@@ -1752,7 +1752,7 @@
       "title_zh": "",
       "in_degree": 45,
       "out_degree": 0,
-      "pagerank": 0.00027332,
+      "pagerank": 0.00027535,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%20755"
@@ -1766,7 +1766,7 @@
       "title_zh": "电力变压器 第3部分：绝缘水平、绝缘试验和外绝缘空气间隙",
       "in_degree": 45,
       "out_degree": 14,
-      "pagerank": 0.00024195,
+      "pagerank": 0.00024258,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201094.3-2017"
@@ -1780,7 +1780,7 @@
       "title_zh": "电缆和光缆绝缘和护套材料通用试验方法 第11部分：通用试验方法 厚度和外形尺寸测量 机械性能试验",
       "in_degree": 45,
       "out_degree": 0,
-      "pagerank": 0.00021092,
+      "pagerank": 0.00021157,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202951.11-2008"
@@ -1794,7 +1794,7 @@
       "title_zh": "",
       "in_degree": 44,
       "out_degree": 0,
-      "pagerank": 0.00029405,
+      "pagerank": 0.00029482,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061850"
@@ -1808,7 +1808,7 @@
       "title_zh": "",
       "in_degree": 44,
       "out_degree": 0,
-      "pagerank": 0.00022735,
+      "pagerank": 0.00022794,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202423.16"
@@ -1822,7 +1822,7 @@
       "title_zh": "加工铜及铜合金牌号和化学成分",
       "in_degree": 44,
       "out_degree": 2,
-      "pagerank": 0.0001677,
+      "pagerank": 0.00016814,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%205231-2022"
@@ -1836,7 +1836,7 @@
       "title_zh": "紧固件机械性能不锈钢螺栓、螺钉和螺柱",
       "in_degree": 44,
       "out_degree": 17,
-      "pagerank": 0.00015779,
+      "pagerank": 0.0001582,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203098.6-2023"
@@ -1850,7 +1850,7 @@
       "title_zh": "",
       "in_degree": 43,
       "out_degree": 0,
-      "pagerank": 0.00062672,
+      "pagerank": 0.00062896,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20156"
@@ -1864,7 +1864,7 @@
       "title_zh": "裸电线试验方法第2部分：尺寸测量",
       "in_degree": 43,
       "out_degree": 8,
-      "pagerank": 0.00032129,
+      "pagerank": 0.00032228,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204909.2-2009"
@@ -1878,7 +1878,7 @@
       "title_zh": "",
       "in_degree": 43,
       "out_degree": 0,
-      "pagerank": 0.00019062,
+      "pagerank": 0.00019112,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2062278"
@@ -1892,7 +1892,7 @@
       "title_zh": "",
       "in_degree": 43,
       "out_degree": 0,
-      "pagerank": 0.00018759,
+      "pagerank": 0.00018818,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20531.1"
@@ -1906,7 +1906,7 @@
       "title_zh": "",
       "in_degree": 43,
       "out_degree": 0,
-      "pagerank": 0.0001802,
+      "pagerank": 0.00018069,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20223"
@@ -1920,7 +1920,7 @@
       "title_zh": "1型六角螺母",
       "in_degree": 43,
       "out_degree": 33,
-      "pagerank": 0.00015863,
+      "pagerank": 0.00015905,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%206170-2015"
@@ -1934,7 +1934,7 @@
       "title_zh": "",
       "in_degree": 42,
       "out_degree": 0,
-      "pagerank": 0.00044198,
+      "pagerank": 0.00044378,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%208170"
@@ -1948,7 +1948,7 @@
       "title_zh": "电能计量装置技术管理规程",
       "in_degree": 42,
       "out_degree": 20,
-      "pagerank": 0.00028282,
+      "pagerank": 0.00028356,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20448-2016"
@@ -1962,7 +1962,7 @@
       "title_zh": "互感器 第 8 部分: 电子式电流互感器",
       "in_degree": 42,
       "out_degree": 95,
-      "pagerank": 0.00021946,
+      "pagerank": 0.00022004,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2020840.8-2007"
@@ -1976,7 +1976,7 @@
       "title_zh": "",
       "in_degree": 42,
       "out_degree": 0,
-      "pagerank": 0.000193,
+      "pagerank": 0.00019351,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20667"
@@ -1990,7 +1990,7 @@
       "title_zh": "",
       "in_degree": 42,
       "out_degree": 0,
-      "pagerank": 0.00016874,
+      "pagerank": 0.0001692,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2020123"
@@ -2004,7 +2004,7 @@
       "title_zh": "量度继电器和保护装置第 27 部分: 产品安全要求",
       "in_degree": 42,
       "out_degree": 29,
-      "pagerank": 0.00016541,
+      "pagerank": 0.00016584,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014598.27-2017"
@@ -2018,7 +2018,7 @@
       "title_zh": "电力变压器 第2部分：液浸式变压器的温升",
       "in_degree": 41,
       "out_degree": 6,
-      "pagerank": 0.00022731,
+      "pagerank": 0.00022791,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201094.2-2013"
@@ -2032,7 +2032,7 @@
       "title_zh": "电能质量电力系统频率偏差",
       "in_degree": 41,
       "out_degree": 0,
-      "pagerank": 0.00021812,
+      "pagerank": 0.0002187,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2015945-2008"
@@ -2046,7 +2046,7 @@
       "title_zh": "",
       "in_degree": 41,
       "out_degree": 0,
-      "pagerank": 0.0001762,
+      "pagerank": 0.00017695,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201690"
@@ -2060,7 +2060,7 @@
       "title_zh": "",
       "in_degree": 41,
       "out_degree": 0,
-      "pagerank": 0.00017226,
+      "pagerank": 0.0001727,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%204824"
@@ -2074,7 +2074,7 @@
       "title_zh": "电力储能基本术语",
       "in_degree": 40,
       "out_degree": 0,
-      "pagerank": 0.00028585,
+      "pagerank": 0.0002866,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%202528-2022"
@@ -2088,7 +2088,7 @@
       "title_zh": "",
       "in_degree": 40,
       "out_degree": 0,
-      "pagerank": 0.00021589,
+      "pagerank": 0.00021646,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060870-5-101"
@@ -2102,7 +2102,7 @@
       "title_zh": "机车车辆非金属材料及室内空气有害物质限量",
       "in_degree": 40,
       "out_degree": 38,
-      "pagerank": 0.00017639,
+      "pagerank": 0.00017686,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=TB%2FT%203139-2021"
@@ -2116,7 +2116,7 @@
       "title_zh": "",
       "in_degree": 39,
       "out_degree": 0,
-      "pagerank": 0.00025331,
+      "pagerank": 0.00025402,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=ISO%206506-1"
@@ -2130,7 +2130,7 @@
       "title_zh": "",
       "in_degree": 39,
       "out_degree": 0,
-      "pagerank": 0.00023773,
+      "pagerank": 0.00023836,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202829"
@@ -2144,7 +2144,7 @@
       "title_zh": "电能质量公用电网间谐波",
       "in_degree": 39,
       "out_degree": 1,
-      "pagerank": 0.0001914,
+      "pagerank": 0.00019191,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2024337-2009"
@@ -2158,7 +2158,7 @@
       "title_zh": "旋转电机整体结构的防护等级(IP 代码) 分级",
       "in_degree": 39,
       "out_degree": 4,
-      "pagerank": 0.000174,
+      "pagerank": 0.00017493,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204942.1-2006"
@@ -2172,7 +2172,7 @@
       "title_zh": "",
       "in_degree": 39,
       "out_degree": 0,
-      "pagerank": 0.00016522,
+      "pagerank": 0.00016565,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060077-1"
@@ -2186,7 +2186,7 @@
       "title_zh": "一般工业用铝及铝合金挤压型材",
       "in_degree": 39,
       "out_degree": 35,
-      "pagerank": 0.00014592,
+      "pagerank": 0.00014633,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%206892-2023"
@@ -2200,7 +2200,7 @@
       "title_zh": "",
       "in_degree": 38,
       "out_degree": 0,
-      "pagerank": 0.0005065,
+      "pagerank": 0.000508,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.19"
@@ -2214,7 +2214,7 @@
       "title_zh": "",
       "in_degree": 38,
       "out_degree": 0,
-      "pagerank": 0.00030856,
+      "pagerank": 0.00030975,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.10"
@@ -2228,7 +2228,7 @@
       "title_zh": "",
       "in_degree": 38,
       "out_degree": 0,
-      "pagerank": 0.00025302,
+      "pagerank": 0.00026181,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20620"
@@ -2242,7 +2242,7 @@
       "title_zh": "交流电压高于1000V的绝缘套管",
       "in_degree": 38,
       "out_degree": 61,
-      "pagerank": 0.00025049,
+      "pagerank": 0.00025115,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204109-2022"
@@ -2256,7 +2256,7 @@
       "title_zh": "",
       "in_degree": 38,
       "out_degree": 0,
-      "pagerank": 0.00022404,
+      "pagerank": 0.00022463,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=DL%2FT%20645"
@@ -2270,7 +2270,7 @@
       "title_zh": "轨道交通 绝缘配合 第1部分：基本要求 电工电子设备的电气间隙和爬电距离",
       "in_degree": 38,
       "out_degree": 0,
-      "pagerank": 0.00018976,
+      "pagerank": 0.00019026,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2032350.1-2025"
@@ -2284,13 +2284,27 @@
       "title_zh": "",
       "in_degree": 38,
       "out_degree": 0,
-      "pagerank": 0.0001675,
+      "pagerank": 0.00016799,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%20222"
     },
     {
       "rank": 164,
+      "code": "GB 11032-2010",
+      "base_code": "GB 11032",
+      "std_type": "GB",
+      "title_en": "Metal-oxide surge arresters without gaps for a. c. systems",
+      "title_zh": "交流无间隙金属氧化物避雷器",
+      "in_degree": 37,
+      "out_degree": 41,
+      "pagerank": 0.00024043,
+      "in_corpus": true,
+      "crcc_cited": false,
+      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2011032-2010"
+    },
+    {
+      "rank": 165,
       "code": "GB/T 14598.24-2017",
       "base_code": "GB/T 14598.24",
       "std_type": "GB/T",
@@ -2298,13 +2312,13 @@
       "title_zh": "量度继电器和保护装置第 24 部分:电力系统暂态数据交换(COMTRADE)通用格式",
       "in_degree": 37,
       "out_degree": 6,
-      "pagerank": 0.00021122,
+      "pagerank": 0.00021177,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014598.24-2017"
     },
     {
-      "rank": 165,
+      "rank": 166,
       "code": "IEC 61000-4-11",
       "base_code": "IEC 61000-4-11",
       "std_type": "IEC",
@@ -2312,13 +2326,13 @@
       "title_zh": "",
       "in_degree": 37,
       "out_degree": 0,
-      "pagerank": 0.00017698,
+      "pagerank": 0.00017745,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2061000-4-11"
     },
     {
-      "rank": 166,
+      "rank": 167,
       "code": "IEC 60068-2-6",
       "base_code": "IEC 60068-2-6",
       "std_type": "IEC",
@@ -2326,13 +2340,13 @@
       "title_zh": "",
       "in_degree": 37,
       "out_degree": 0,
-      "pagerank": 0.00015524,
+      "pagerank": 0.00015569,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060068-2-6"
     },
     {
-      "rank": 167,
+      "rank": 168,
       "code": "GB/T 31464-2022",
       "base_code": "GB/T 31464",
       "std_type": "GB/T",
@@ -2340,13 +2354,13 @@
       "title_zh": "电网运行准则",
       "in_degree": 36,
       "out_degree": 95,
-      "pagerank": 0.00040672,
+      "pagerank": 0.00040779,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2031464-2022"
     },
     {
-      "rank": 168,
+      "rank": 169,
       "code": "GB/T 4909.3",
       "base_code": "GB/T 4909.3",
       "std_type": "GB/T",
@@ -2354,24 +2368,10 @@
       "title_zh": "",
       "in_degree": 36,
       "out_degree": 0,
-      "pagerank": 0.00028367,
+      "pagerank": 0.00028457,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204909.3"
-    },
-    {
-      "rank": 169,
-      "code": "GB 11032-2010",
-      "base_code": "GB 11032",
-      "std_type": "GB",
-      "title_en": "Metal-oxide surge arresters without gaps for a. c. systems",
-      "title_zh": "交流无间隙金属氧化物避雷器",
-      "in_degree": 36,
-      "out_degree": 41,
-      "pagerank": 0.00023729,
-      "in_corpus": true,
-      "crcc_cited": false,
-      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2011032-2010"
     },
     {
       "rank": 170,
@@ -2382,13 +2382,27 @@
       "title_zh": "继电保护和安全自动装置技术规程",
       "in_degree": 36,
       "out_degree": 11,
-      "pagerank": 0.00022358,
+      "pagerank": 0.00022417,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2014285-2006"
     },
     {
       "rank": 171,
+      "code": "GB/T 5465.2",
+      "base_code": "GB/T 5465.2",
+      "std_type": "GB/T",
+      "title_en": "",
+      "title_zh": "",
+      "in_degree": 36,
+      "out_degree": 0,
+      "pagerank": 0.00019846,
+      "in_corpus": false,
+      "crcc_cited": false,
+      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%205465.2"
+    },
+    {
+      "rank": 172,
       "code": "GB/T 21429-2008",
       "base_code": "GB/T 21429",
       "std_type": "GB/T",
@@ -2396,13 +2410,13 @@
       "title_zh": "户外和户内电气设备用空心复合绝缘子定义、试验方法、接收准则和设计推荐 北京复兴门外三里河北街16号",
       "in_degree": 36,
       "out_degree": 23,
-      "pagerank": 0.00019334,
+      "pagerank": 0.00019385,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2021429-2008"
     },
     {
-      "rank": 172,
+      "rank": 173,
       "code": "GB/T 7251.1-2023",
       "base_code": "GB/T 7251.1",
       "std_type": "GB/T",
@@ -2410,13 +2424,13 @@
       "title_zh": "低压成套开关设备和控制设备 第1部分：总则",
       "in_degree": 36,
       "out_degree": 69,
-      "pagerank": 0.00018305,
+      "pagerank": 0.00018353,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%207251.1-2023"
     },
     {
-      "rank": 173,
+      "rank": 174,
       "code": "GB/T 5169.16",
       "base_code": "GB/T 5169.16",
       "std_type": "GB/T",
@@ -2424,13 +2438,13 @@
       "title_zh": "",
       "in_degree": 36,
       "out_degree": 0,
-      "pagerank": 0.00018026,
+      "pagerank": 0.0001812,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%205169.16"
     },
     {
-      "rank": 174,
+      "rank": 175,
       "code": "GB/T 10561",
       "base_code": "GB/T 10561",
       "std_type": "GB/T",
@@ -2438,13 +2452,13 @@
       "title_zh": "",
       "in_degree": 36,
       "out_degree": 0,
-      "pagerank": 0.00014479,
+      "pagerank": 0.00014521,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2010561"
     },
     {
-      "rank": 175,
+      "rank": 176,
       "code": "GB/T 4365",
       "base_code": "GB/T 4365",
       "std_type": "GB/T",
@@ -2452,13 +2466,13 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00078401,
+      "pagerank": 0.00078785,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204365"
     },
     {
-      "rank": 176,
+      "rank": 177,
       "code": "IEC 60076-3",
       "base_code": "IEC 60076-3",
       "std_type": "IEC",
@@ -2466,13 +2480,13 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00024679,
+      "pagerank": 0.00024744,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards/iec-60076"
     },
     {
-      "rank": 177,
+      "rank": 178,
       "code": "IEC 60076-2",
       "base_code": "IEC 60076-2",
       "std_type": "IEC",
@@ -2480,13 +2494,13 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00024575,
+      "pagerank": 0.0002464,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards/iec-60076"
     },
     {
-      "rank": 178,
+      "rank": 179,
       "code": "GB/T 4340.1",
       "base_code": "GB/T 4340.1",
       "std_type": "GB/T",
@@ -2494,24 +2508,10 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00019583,
+      "pagerank": 0.00019638,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204340.1"
-    },
-    {
-      "rank": 179,
-      "code": "GB/T 5465.2",
-      "base_code": "GB/T 5465.2",
-      "std_type": "GB/T",
-      "title_en": "",
-      "title_zh": "",
-      "in_degree": 35,
-      "out_degree": 0,
-      "pagerank": 0.00019523,
-      "in_corpus": false,
-      "crcc_cited": false,
-      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%205465.2"
     },
     {
       "rank": 180,
@@ -2522,7 +2522,7 @@
       "title_zh": "互感器 第2部分：电流互感器的补充技术要求",
       "in_degree": 35,
       "out_degree": 11,
-      "pagerank": 0.00018105,
+      "pagerank": 0.00018154,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2020840.2-2014"
@@ -2536,7 +2536,7 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00016565,
+      "pagerank": 0.00016654,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%205169.11"
@@ -2550,7 +2550,7 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00014921,
+      "pagerank": 0.00014962,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2020125"
@@ -2564,7 +2564,7 @@
       "title_zh": "",
       "in_degree": 35,
       "out_degree": 0,
-      "pagerank": 0.00014097,
+      "pagerank": 0.00014135,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%203280"
@@ -2578,7 +2578,7 @@
       "title_zh": "铁路通信信号产品的绝缘耐压",
       "in_degree": 35,
       "out_degree": 3,
-      "pagerank": 0.00013991,
+      "pagerank": 0.00014027,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=TB%2FT%201448-2018"
@@ -2592,7 +2592,7 @@
       "title_zh": "交流系统用高压瓷和玻璃绝缘子的人工污秽试验",
       "in_degree": 34,
       "out_degree": 8,
-      "pagerank": 0.00030851,
+      "pagerank": 0.00030967,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%204585-2024"
@@ -2606,7 +2606,7 @@
       "title_zh": "电工术语 高压开关设备和控制设备",
       "in_degree": 34,
       "out_degree": 5,
-      "pagerank": 0.00025175,
+      "pagerank": 0.00025245,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202900.20-2016"
@@ -2620,7 +2620,7 @@
       "title_zh": "",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00021478,
+      "pagerank": 0.00021536,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=JB%2FT%208177"
@@ -2634,7 +2634,7 @@
       "title_zh": "标称电压高于 1 000 V 系统用户内和户外支柱绝缘子第 1 部分: 瓷或玻璃绝缘子的试验",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00020504,
+      "pagerank": 0.00020558,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%208287.1-2008"
@@ -2648,7 +2648,7 @@
       "title_zh": "2 引用标准 3 术语定义",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00018925,
+      "pagerank": 0.00018985,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%201993-1993"
@@ -2662,27 +2662,41 @@
       "title_zh": "",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00017693,
+      "pagerank": 0.0001774,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=IEC%2060947-1"
     },
     {
       "rank": 191,
+      "code": "GB/T 6553-2014",
+      "base_code": "GB/T 6553",
+      "std_type": "GB/T",
+      "title_en": "Electrical insulating materials used under severe ambient conditions - Test methods for evaluating resistance to tracking and erosion",
+      "title_zh": "严酷环境条件下使用的电气绝缘材料 评定耐电痕化和蚀损的试验方法",
+      "in_degree": 34,
+      "out_degree": 0,
+      "pagerank": 0.00016952,
+      "in_corpus": true,
+      "crcc_cited": false,
+      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%206553-2014"
+    },
+    {
+      "rank": 192,
       "code": "GB/T 11021-2014",
       "base_code": "GB/T 11021",
       "std_type": "GB/T",
       "title_en": "Electrical insulation - Thermal evaluation and designation",
       "title_zh": "电气绝缘耐热性和表示方法",
       "in_degree": 34,
-      "out_degree": 5,
-      "pagerank": 0.00016409,
+      "out_degree": 4,
+      "pagerank": 0.00016455,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2011021-2014"
     },
     {
-      "rank": 192,
+      "rank": 193,
       "code": "GB/T 1402-2025",
       "base_code": "GB/T 1402",
       "std_type": "GB/T",
@@ -2690,13 +2704,13 @@
       "title_zh": "轨道交通 牵引供电系统电压",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.0001485,
+      "pagerank": 0.0001489,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards/gb-t-1402"
     },
     {
-      "rank": 193,
+      "rank": 194,
       "code": "GB/T 2951.21-2008",
       "base_code": "GB/T 2951.21",
       "std_type": "GB/T",
@@ -2704,13 +2718,13 @@
       "title_zh": "电缆和光缆绝缘和护套材料通用试验方法 第21部分：弹性体混合料专用试验方法 耐臭氧试验-热延伸试验-浸矿物油试验",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00013541,
+      "pagerank": 0.00013586,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%202951.21-2008"
     },
     {
-      "rank": 194,
+      "rank": 195,
       "code": "GB/T 93",
       "base_code": "GB/T 93",
       "std_type": "GB/T",
@@ -2718,13 +2732,13 @@
       "title_zh": "",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00013479,
+      "pagerank": 0.00013514,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2093"
     },
     {
-      "rank": 195,
+      "rank": 196,
       "code": "GB/T 91",
       "base_code": "GB/T 91",
       "std_type": "GB/T",
@@ -2732,13 +2746,13 @@
       "title_zh": "",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.00013384,
+      "pagerank": 0.00013419,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2091"
     },
     {
-      "rank": 196,
+      "rank": 197,
       "code": "GB/T 95",
       "base_code": "GB/T 95",
       "std_type": "GB/T",
@@ -2746,13 +2760,13 @@
       "title_zh": "",
       "in_degree": 34,
       "out_degree": 0,
-      "pagerank": 0.0001322,
+      "pagerank": 0.00013255,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%2095"
     },
     {
-      "rank": 197,
+      "rank": 198,
       "code": "GB 50171-2012",
       "base_code": "GB 50171",
       "std_type": "GB",
@@ -2760,13 +2774,13 @@
       "title_zh": "电气装置安装工程 盘、柜及二次回路接线施工及验收规范",
       "in_degree": 33,
       "out_degree": 0,
-      "pagerank": 0.00024576,
+      "pagerank": 0.0002464,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2050171-2012"
     },
     {
-      "rank": 198,
+      "rank": 199,
       "code": "GB 1094.5-2008",
       "base_code": "GB 1094.5",
       "std_type": "GB",
@@ -2774,13 +2788,13 @@
       "title_zh": "电力变压器 第5部分：承受短路的能力",
       "in_degree": 33,
       "out_degree": 9,
-      "pagerank": 0.00020968,
+      "pagerank": 0.00021024,
       "in_corpus": true,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%201094.5-2008"
     },
     {
-      "rank": 199,
+      "rank": 200,
       "code": "ISO 2859-1",
       "base_code": "ISO 2859-1",
       "std_type": "ISO",
@@ -2788,24 +2802,10 @@
       "title_zh": "",
       "in_degree": 33,
       "out_degree": 0,
-      "pagerank": 0.00018567,
+      "pagerank": 0.00018624,
       "in_corpus": false,
       "crcc_cited": false,
       "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=ISO%202859-1"
-    },
-    {
-      "rank": 200,
-      "code": "GB/T 6553-2014",
-      "base_code": "GB/T 6553",
-      "std_type": "GB/T",
-      "title_en": "Electrical insulating materials used under severe ambient conditions - Test methods for evaluating resistance to tracking and erosion",
-      "title_zh": "严酷环境条件下使用的电气绝缘材料 评定耐电痕化和蚀损的试验方法",
-      "in_degree": 33,
-      "out_degree": 0,
-      "pagerank": 0.00016656,
-      "in_corpus": true,
-      "crcc_cited": false,
-      "chinarailgrid_url": "https://www.chinarailgrid.com/standards?q=GB%2FT%206553-2014"
     }
   ]
 }

@@ -94,6 +94,23 @@ summary = load_dataset("chinarailgrid/china-railway-power-standards-citation-gra
 Maintained by [ChinaRailGrid](https://www.chinarailgrid.com/standards) · Powered by [isot.si](https://isot.si/) (websites, engineering tools, and verified corpora).
 """
 
+KAGGLE_TITLE = "China Railway & Power Standards Citation Graph"
+KAGGLE_SUBTITLE = "5,013 Standards, 48,145 Citations & 1,945 Supersession DAG Edges"
+KAGGLE_UPDATE_FREQUENCY = "quarterly"
+KAGGLE_KEYWORDS = ["engineering", "transportation", "energy", "tabular", "business"]
+KAGGLE_LICENSES = [{"name": "CC-BY-4.0"}]
+VALID_KAGGLE_FREQUENCIES = {
+    "not specified",
+    "never",
+    "annually",
+    "quarterly",
+    "monthly",
+    "weekly",
+    "daily",
+    "hourly",
+}
+VERIFIED_KAGGLE_KEYWORDS = {"engineering", "transportation", "energy", "tabular", "business"}
+
 KAGGLE_DESCRIPTION = (
     "Open, machine-readable directed normative citation graph and supersession lifecycle DAG for "
     "5,013 Chinese and international railway electrification, rolling stock, signaling, track, and "
@@ -101,9 +118,9 @@ KAGGLE_DESCRIPTION = (
     "Q/GDW, T/CEC, TB, EN, GTJ, GB, NB/T, Q/CR, IEC, JB/T, and others).\n\n"
     "Highlights (Version 2026.12.1, Snapshot 2026-12-28):\n"
     "- 5,013 indexed standard nodes (4,837 active, 176 superseded, 270 CRCC-cited, 430 official IEC/ISO/EN adoptions)\n"
-    "- 48,167 cleaned directed normative citation edges (17,526 in-corpus, 30,641 linking to 8,628 external standards, 9,574 international IEC/ISO/EN/IEEE citations)\n"
+    "- 48,145 cleaned directed normative citation edges (17,548 in-corpus, 30,597 linking to 8,581 external standards, 9,565 international IEC/ISO/EN/IEEE citations)\n"
     "- 1,945 acyclic supersession lifecycle edges across 3,523 standards (0 cycles, max depth 3)\n"
-    "- Precomputed directed PageRank (d=0.85) and in/out degrees over the unified 13,641-node citation graph\n"
+    "- Precomputed directed PageRank (d=0.85) and in/out degrees over the unified 13,594-node citation graph\n"
     "- Top 200 most-cited standards and 47-row issuing-body summary with RFC-4180 CSV and JSON/JSONL parity\n\n"
     "Bibliographic metadata and directed citation edges only; full standard texts and normative tables "
     "remain subject to issuing bodies' copyright.\n\n"
@@ -135,14 +152,14 @@ KAGGLE_RESOURCES = [
                 {"name": "primary_sector", "type": "string", "description": "Primary ChinaRailGrid engineering sector (S1-S6)."},
                 {"name": "in_degree", "type": "integer", "description": "Incoming normative citation count."},
                 {"name": "out_degree", "type": "integer", "description": "Outgoing normative citation count."},
-                {"name": "pagerank", "type": "number", "description": "Directed PageRank (d=0.85) over unified 13,641-node citation graph."},
+                {"name": "pagerank", "type": "number", "description": "Directed PageRank (d=0.85) over unified 13,594-node citation graph."},
                 {"name": "chinarailgrid_url", "type": "string", "description": "Live ChinaRailGrid canonical hub or lookup URL."},
             ]
         },
     },
     {
         "path": "data/citation_edges.csv",
-        "description": "48,167 cleaned directed normative citation edges between citing corpus standards and cited Chinese or international target standards.",
+        "description": "48,145 cleaned directed normative citation edges between citing corpus standards and cited Chinese or international target standards.",
         "schema": {
             "fields": [
                 {"name": "source_code", "type": "string", "description": "Citing standard code."},
@@ -209,6 +226,73 @@ KAGGLE_RESOURCES = [
 ]
 
 
+def build_kaggle_metadata() -> dict:
+    return {
+        "id": KAGGLE_DATASET_SLUG,
+        "title": KAGGLE_TITLE,
+        "subtitle": KAGGLE_SUBTITLE,
+        "description": KAGGLE_DESCRIPTION,
+        "isPrivate": False,
+        "licenses": KAGGLE_LICENSES,
+        "keywords": KAGGLE_KEYWORDS,
+        "expectedUpdateFrequency": KAGGLE_UPDATE_FREQUENCY,
+        "resources": KAGGLE_RESOURCES,
+    }
+
+
+def validate_hf_dry_run() -> None:
+    orig_readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+    card_text = HF_YAML_HEADER + orig_readme.rstrip() + "\n" + HF_QUICKSTART_FOOTER
+    if "https://isot.si/" not in card_text:
+        raise ValueError("HF README card missing https://isot.si/ attribution")
+    for line in HF_YAML_HEADER.splitlines():
+        s = line.strip()
+        if s.startswith("path: "):
+            rel = s.split("path: ", 1)[1].strip()
+            if not (REPO_ROOT / rel).is_file():
+                raise ValueError(f"HF config data file missing: {rel}")
+    try:
+        from huggingface_hub import DatasetCard
+
+        card = DatasetCard(card_text)
+        card.validate()
+    except ImportError:
+        pass
+
+
+def validate_kaggle_dry_run() -> None:
+    import csv
+
+    meta = build_kaggle_metadata()
+    if not (6 <= len(meta["title"]) <= 50):
+        raise ValueError(f"Kaggle title length {len(meta['title'])} outside [6, 50]")
+    if not (20 <= len(meta["subtitle"]) <= 80):
+        raise ValueError(f"Kaggle subtitle length {len(meta['subtitle'])} outside [20, 80]")
+    if meta["expectedUpdateFrequency"] not in VALID_KAGGLE_FREQUENCIES:
+        raise ValueError(f"Invalid Kaggle expectedUpdateFrequency: {meta['expectedUpdateFrequency']}")
+    if not meta["licenses"] or meta["licenses"][0].get("name") != "CC-BY-4.0":
+        raise ValueError(f"Invalid Kaggle license slug: {meta['licenses']}")
+    bad_kw = [k for k in meta["keywords"] if k not in VERIFIED_KAGGLE_KEYWORDS]
+    if bad_kw:
+        raise ValueError(f"Unverified Kaggle keyword slugs: {bad_kw}")
+    if "https://isot.si/" not in meta["description"]:
+        raise ValueError("Kaggle description missing https://isot.si/ attribution")
+    if not meta["resources"]:
+        raise ValueError("Kaggle resources list is empty")
+    for res in meta["resources"]:
+        p = REPO_ROOT / res["path"]
+        if not p.is_file():
+            raise ValueError(f"Kaggle resource missing on disk: {res['path']}")
+        with p.open("r", encoding="utf-8", newline="") as f:
+            actual_cols = csv.DictReader(f).fieldnames or []
+        meta_cols = [fld["name"] for fld in res["schema"]["fields"]]
+        if actual_cols != meta_cols:
+            raise ValueError(f"Kaggle column schema mismatch for {res['path']}: {meta_cols} != {actual_cols}")
+        empty_desc = [fld["name"] for fld in res["schema"]["fields"] if not fld.get("description", "").strip()]
+        if empty_desc:
+            raise ValueError(f"Kaggle missing column descriptions for {res['path']}: {empty_desc}")
+
+
 def load_secret(env_var: str, token_file: str | None) -> str:
     val = os.environ.get(env_var, "").strip()
     if val:
@@ -222,8 +306,9 @@ def load_secret(env_var: str, token_file: str | None) -> str:
 
 def sync_huggingface(tag: str | None, message: str, dry_run: bool, token_file: str | None) -> None:
     if dry_run:
+        validate_hf_dry_run()
         has_tok = bool(os.environ.get("HF_TOKEN", "").strip() or (token_file and Path(token_file).exists()))
-        print(f"[DRY-RUN] Hugging Face -> {HF_REPO_ID} (tag={tag}, token_loaded={has_tok})")
+        print(f"[DRY-RUN] Hugging Face -> {HF_REPO_ID} (tag={tag}, schema=VALID, token_loaded={has_tok})")
         return
 
     token = load_secret("HF_TOKEN", token_file)
@@ -260,8 +345,13 @@ def sync_huggingface(tag: str | None, message: str, dry_run: bool, token_file: s
 
 def sync_kaggle(message: str, create_new: bool, dry_run: bool, token_file: str | None) -> None:
     if dry_run:
+        validate_kaggle_dry_run()
         has_tok = bool(os.environ.get("KAGGLE_API_TOKEN", "").strip() or (token_file and Path(token_file).exists()))
-        print(f"[DRY-RUN] Kaggle -> {KAGGLE_DATASET_SLUG} (create_new={create_new}, token_loaded={has_tok})")
+        print(
+            f"[DRY-RUN] Kaggle -> {KAGGLE_DATASET_SLUG} "
+            f"(create_new={create_new}, subtitle_len={len(KAGGLE_SUBTITLE)}, "
+            f"freq={KAGGLE_UPDATE_FREQUENCY}, schema=VALID, token_loaded={has_tok})"
+        )
         return
 
     token = load_secret("KAGGLE_API_TOKEN", token_file)
@@ -273,16 +363,7 @@ def sync_kaggle(message: str, create_new: bool, dry_run: bool, token_file: str |
     with tempfile.TemporaryDirectory(prefix="crg_kaggle_") as tmp:
         stage = Path(tmp) / "stage"
         shutil.copytree(REPO_ROOT, stage, ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc"))
-        metadata = {
-            "id": KAGGLE_DATASET_SLUG,
-            "title": "China Railway & Power Standards Citation Graph",
-            "subtitle": "5,013 technical standards, 48,167 normative citations, and 1,945 supersession DAG edges",
-            "description": KAGGLE_DESCRIPTION,
-            "isPrivate": False,
-            "licenses": [{"name": "Attribution 4.0 International (CC BY 4.0)"}],
-            "keywords": ["engineering", "transportation", "energy", "graphs", "tabular"],
-            "resources": KAGGLE_RESOURCES,
-        }
+        metadata = build_kaggle_metadata()
         (stage / "dataset-metadata.json").write_text(
             json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8"
         )
@@ -293,7 +374,6 @@ def sync_kaggle(message: str, create_new: bool, dry_run: bool, token_file: str |
                 dir_mode="zip",
                 quiet=False,
             )
-            print(f"[OK] Kaggle dataset created: {getattr(res, 'url', KAGGLE_DATASET_SLUG)}")
         else:
             res = api.dataset_create_version(
                 folder=str(stage),
@@ -301,7 +381,8 @@ def sync_kaggle(message: str, create_new: bool, dry_run: bool, token_file: str |
                 dir_mode="zip",
                 quiet=False,
             )
-            print(f"[OK] Kaggle version published: {getattr(res, 'url', KAGGLE_DATASET_SLUG)}")
+        api.dataset_metadata_update(KAGGLE_DATASET_SLUG, str(stage))
+        print(f"[OK] Kaggle published & metadata synced: {getattr(res, 'url', KAGGLE_DATASET_SLUG)}")
 
 
 def main() -> int:

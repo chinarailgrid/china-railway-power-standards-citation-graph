@@ -23,4 +23,4 @@ keywords:
   - pagerank
   - bibliometrics
   - standards-lifecycle
-abstract: "Open, machine-readable directed normative citation graph and supersession lifecycle DAG covering 5,013 Chinese and international railway and power equipment standards across 47 issuing-body series, 48,167 cleaned directed citation edges (17,526 in-corpus and 30,641 referencing 8,628 external standards, including 9,574 international IEC/ISO/EN/IEEE citations), 1,945 acyclic supersession edges across 3,523 standards, precomputed PageRank and degree centrality metrics, and top-200 most-cited engineering standards."
+abstract: "Open, machine-readable directed normative citation graph and supersession lifecycle DAG covering 5,013 Chinese and international railway and power equipment standards across 47 issuing-body series, 48,145 cleaned directed citation edges (17,548 in-corpus and 30,597 referencing 8,581 external standards, including 9,565 international IEC/ISO/EN/IEEE citations), 1,945 acyclic supersession edges across 3,523 standards, precomputed PageRank and degree centrality metrics over the unified 13,594-node graph, and top-200 most-cited engineering standards."
